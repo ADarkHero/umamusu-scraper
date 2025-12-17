@@ -1,0 +1,3919 @@
+[
+    {
+        "Skill-Info": "Common Skills",
+        "Skill Name": "Right-Handed ◎右回り◎",
+        "Description": "Increase performance on right-handed tracks.",
+        "Skill Points": "200",
+        "Eval. Points": "174",
+        "Point Ratio": "0.87"
+    },
+    {
+        "Skill-Info": "Common Skills",
+        "Skill Name": "Right-Handed ○右回り○",
+        "Description": "Moderately increase performance on right-handed tracks.",
+        "Skill Points": "90",
+        "Eval. Points": "129",
+        "Point Ratio": "1.43"
+    },
+    {
+        "Skill-Info": "Common Skills",
+        "Skill Name": "Left-Handed ◎左回り◎",
+        "Description": "Increase performance on left-handed tracks.",
+        "Skill Points": "200",
+        "Eval. Points": "174",
+        "Point Ratio": "0.87"
+    },
+    {
+        "Skill-Info": "Common Skills",
+        "Skill Name": "Left-Handed ○左回り○",
+        "Description": "Moderately increase performance on left-handed tracks.",
+        "Skill Points": "90",
+        "Eval. Points": "129",
+        "Point Ratio": "1.43"
+    },
+    {
+        "Skill-Info": "Common Skills",
+        "Skill Name": "Tokyo Racecourse ◎東京レース場◎",
+        "Description": "Increase performance at Tokyo Racecourse.",
+        "Skill Points": "200",
+        "Eval. Points": "174",
+        "Point Ratio": "0.87"
+    },
+    {
+        "Skill-Info": "Common Skills",
+        "Skill Name": "Tokyo Racecourse ○東京レース場○",
+        "Description": "Moderately increase performance at Tokyo Racecourse.",
+        "Skill Points": "90",
+        "Eval. Points": "129",
+        "Point Ratio": "1.43"
+    },
+    {
+        "Skill-Info": "Common Skills",
+        "Skill Name": "Nakayama Racecourse ◎中山レース場◎",
+        "Description": "Increase performance at Nakayama Racecourse.",
+        "Skill Points": "200",
+        "Eval. Points": "174",
+        "Point Ratio": "0.87"
+    },
+    {
+        "Skill-Info": "Common Skills",
+        "Skill Name": "Nakayama Racecourse ○中山レース場○",
+        "Description": "Moderately increase performance at Nakayama Racecourse.",
+        "Skill Points": "90",
+        "Eval. Points": "129",
+        "Point Ratio": "1.43"
+    },
+    {
+        "Skill-Info": "Common Skills",
+        "Skill Name": "Hanshin Racecourse ◎阪神レース場◎",
+        "Description": "Increase performance at Hanshin Racecourse.",
+        "Skill Points": "200",
+        "Eval. Points": "174",
+        "Point Ratio": "0.87"
+    },
+    {
+        "Skill-Info": "Common Skills",
+        "Skill Name": "Hanshin Racecourse ○阪神レース場○",
+        "Description": "Moderately increase performance at Hanshin Racecourse.",
+        "Skill Points": "90",
+        "Eval. Points": "129",
+        "Point Ratio": "1.43"
+    },
+    {
+        "Skill-Info": "Common Skills",
+        "Skill Name": "Kyoto Racecourse ◎京都レース場◎",
+        "Description": "Increase performance at Kyoto Racecourse.",
+        "Skill Points": "200",
+        "Eval. Points": "174",
+        "Point Ratio": "0.87"
+    },
+    {
+        "Skill-Info": "Common Skills",
+        "Skill Name": "Kyoto Racecourse ○京都レース場○",
+        "Description": "Moderately increase performance at Kyoto Racecourse.",
+        "Skill Points": "90",
+        "Eval. Points": "129",
+        "Point Ratio": "1.43"
+    },
+    {
+        "Skill-Info": "Common Skills",
+        "Skill Name": "Chukyo Racecourse ◎中京レース場◎",
+        "Description": "Increase performance at Chukyo Racecourse.",
+        "Skill Points": "200",
+        "Eval. Points": "174",
+        "Point Ratio": "0.87"
+    },
+    {
+        "Skill-Info": "Common Skills",
+        "Skill Name": "Chukyo Racecourse ○中京レース場○",
+        "Description": "Moderately increase performance at Chukyo Racecourse.",
+        "Skill Points": "90",
+        "Eval. Points": "129",
+        "Point Ratio": "1.43"
+    },
+    {
+        "Skill-Info": "Common Skills",
+        "Skill Name": "Sapporo Racecourse ◎札幌レース場◎",
+        "Description": "Increase performance at Sapporo Racecourse.",
+        "Skill Points": "160",
+        "Eval. Points": "174",
+        "Point Ratio": "1.09"
+    },
+    {
+        "Skill-Info": "Common Skills",
+        "Skill Name": "Sapporo Racecourse ○札幌レース場○",
+        "Description": "Moderately increase performance at Sapporo Racecourse.",
+        "Skill Points": "70",
+        "Eval. Points": "129",
+        "Point Ratio": "1.84"
+    },
+    {
+        "Skill-Info": "Common Skills",
+        "Skill Name": "Hakodate Racecourse ◎函館レース場◎",
+        "Description": "Increase performance at Hakodate Racecourse.",
+        "Skill Points": "160",
+        "Eval. Points": "174",
+        "Point Ratio": "1.09"
+    },
+    {
+        "Skill-Info": "Common Skills",
+        "Skill Name": "Hakodate Racecourse ○函館レース場○",
+        "Description": "Moderately increase performance at Hakodate Racecourse.",
+        "Skill Points": "70",
+        "Eval. Points": "129",
+        "Point Ratio": "1.84"
+    },
+    {
+        "Skill-Info": "Common Skills",
+        "Skill Name": "Fukushima Racecourse ◎福島レース場◎",
+        "Description": "Increase performance at Fukushima Racecourse.",
+        "Skill Points": "160",
+        "Eval. Points": "174",
+        "Point Ratio": "1.09"
+    },
+    {
+        "Skill-Info": "Common Skills",
+        "Skill Name": "Fukushima Racecourse ○福島レース場○",
+        "Description": "Moderately increase performance at Fukushima Racecourse.",
+        "Skill Points": "70",
+        "Eval. Points": "129",
+        "Point Ratio": "1.84"
+    },
+    {
+        "Skill-Info": "Common Skills",
+        "Skill Name": "Niigata Racecourse ◎新潟レース場◎",
+        "Description": "Increase performance at Niigata Racecourse.",
+        "Skill Points": "160",
+        "Eval. Points": "174",
+        "Point Ratio": "1.09"
+    },
+    {
+        "Skill-Info": "Common Skills",
+        "Skill Name": "Niigata Racecourse ○新潟レース場○",
+        "Description": "Moderately increase performance at Niigata Racecourse.",
+        "Skill Points": "70",
+        "Eval. Points": "129",
+        "Point Ratio": "1.84"
+    },
+    {
+        "Skill-Info": "Common Skills",
+        "Skill Name": "Kokura Racecourse ◎小倉レース場◎",
+        "Description": "Increase performance at Kokura Racecourse.",
+        "Skill Points": "160",
+        "Eval. Points": "174",
+        "Point Ratio": "1.09"
+    },
+    {
+        "Skill-Info": "Common Skills",
+        "Skill Name": "Kokura Racecourse ○小倉レース場○",
+        "Description": "Moderately increase performance at Kokura Racecourse.",
+        "Skill Points": "70",
+        "Eval. Points": "129",
+        "Point Ratio": "1.84"
+    },
+    {
+        "Skill-Info": "Common Skills",
+        "Skill Name": "Oi Racecourse ◎大井レース場◎",
+        "Description": "Increase performance at Oi Racecourse.",
+        "Skill Points": "200",
+        "Eval. Points": "174",
+        "Point Ratio": "0.87"
+    },
+    {
+        "Skill-Info": "Common Skills",
+        "Skill Name": "Oi Racecourse ○大井レース場○",
+        "Description": "Moderately increase performance at Oi Racecourse.",
+        "Skill Points": "90",
+        "Eval. Points": "129",
+        "Point Ratio": "1.43"
+    },
+    {
+        "Skill-Info": "Common Skills",
+        "Skill Name": "Standard Distance ◎根幹距離◎",
+        "Description": "Increase performance over standard distances (multiples of 400m).",
+        "Skill Points": "200",
+        "Eval. Points": "174",
+        "Point Ratio": "0.87",
+        "type": "multiples of 400m"
+    },
+    {
+        "Skill-Info": "Common Skills",
+        "Skill Name": "Standard Distance ○根幹距離○",
+        "Description": "Moderately increase performance over standard distances (multiples of 400m).",
+        "Skill Points": "90",
+        "Eval. Points": "129",
+        "Point Ratio": "1.43",
+        "type": "multiples of 400m"
+    },
+    {
+        "Skill-Info": "Common Skills",
+        "Skill Name": "Non-Standard Distance ◎非根幹距離◎",
+        "Description": "Increase performance over non-standard distances (non-multiples of 400m).",
+        "Skill Points": "200",
+        "Eval. Points": "174",
+        "Point Ratio": "0.87",
+        "type": "non-multiples of 400m"
+    },
+    {
+        "Skill-Info": "Common Skills",
+        "Skill Name": "Non-Standard Distance ○非根幹距離○",
+        "Description": "Moderately increase performance over non-standard distances (non-multiples of 400m).",
+        "Skill Points": "90",
+        "Eval. Points": "129",
+        "Point Ratio": "1.43",
+        "type": "non-multiples of 400m"
+    },
+    {
+        "Skill-Info": "Common Skills",
+        "Skill Name": "Firm Conditions ◎良バ場◎",
+        "Description": "Increase performance on firm ground.",
+        "Skill Points": "200",
+        "Eval. Points": "174",
+        "Point Ratio": "0.87"
+    },
+    {
+        "Skill-Info": "Common Skills",
+        "Skill Name": "Firm Conditions ○良バ場○",
+        "Description": "Moderately increase performance on firm ground.",
+        "Skill Points": "90",
+        "Eval. Points": "129",
+        "Point Ratio": "1.43"
+    },
+    {
+        "Skill-Info": "Common Skills",
+        "Skill Name": "Wet Conditions ◎道悪◎",
+        "Description": "Increase performance on good, soft, and heavy ground.",
+        "Skill Points": "200",
+        "Eval. Points": "174",
+        "Point Ratio": "0.87"
+    },
+    {
+        "Skill-Info": "Common Skills",
+        "Skill Name": "Wet Conditions ○道悪○",
+        "Description": "Moderately increase performance on good, soft, and heavy ground.",
+        "Skill Points": "90",
+        "Eval. Points": "129",
+        "Point Ratio": "1.43"
+    },
+    {
+        "Skill-Info": "Common Skills",
+        "Skill Name": "Spring Runner ◎春ウマ娘◎",
+        "Description": "Increase performance in spring.",
+        "Skill Points": "200",
+        "Eval. Points": "174",
+        "Point Ratio": "0.87"
+    },
+    {
+        "Skill-Info": "Common Skills",
+        "Skill Name": "Spring Runner ○春ウマ娘○",
+        "Description": "Moderately increase performance in spring.",
+        "Skill Points": "90",
+        "Eval. Points": "129",
+        "Point Ratio": "1.43"
+    },
+    {
+        "Skill-Info": "Common Skills",
+        "Skill Name": "Summer Runner ◎夏ウマ娘◎",
+        "Description": "Increase performance in summer.",
+        "Skill Points": "200",
+        "Eval. Points": "174",
+        "Point Ratio": "0.87"
+    },
+    {
+        "Skill-Info": "Common Skills",
+        "Skill Name": "Summer Runner ○夏ウマ娘○",
+        "Description": "Moderately increase performance in summer.",
+        "Skill Points": "90",
+        "Eval. Points": "129",
+        "Point Ratio": "1.43"
+    },
+    {
+        "Skill-Info": "Common Skills",
+        "Skill Name": "Fall Runner ◎秋ウマ娘◎",
+        "Description": "Increase performance in fall.",
+        "Skill Points": "200",
+        "Eval. Points": "174",
+        "Point Ratio": "0.87"
+    },
+    {
+        "Skill-Info": "Common Skills",
+        "Skill Name": "Fall Runner ○秋ウマ娘○",
+        "Description": "Moderately increase performance in fall.",
+        "Skill Points": "90",
+        "Eval. Points": "129",
+        "Point Ratio": "1.43"
+    },
+    {
+        "Skill-Info": "Common Skills",
+        "Skill Name": "Winter Runner ◎冬ウマ娘◎",
+        "Description": "Increase performance in winter.",
+        "Skill Points": "200",
+        "Eval. Points": "174",
+        "Point Ratio": "0.87"
+    },
+    {
+        "Skill-Info": "Common Skills",
+        "Skill Name": "Winter Runner ○冬ウマ娘○",
+        "Description": "Moderately increase performance in winter.",
+        "Skill Points": "90",
+        "Eval. Points": "129",
+        "Point Ratio": "1.43"
+    },
+    {
+        "Skill-Info": "Common Skills",
+        "Skill Name": "Sunny Days ◎晴れの日◎",
+        "Description": "Increase performance in sunny weather.",
+        "Skill Points": "200",
+        "Eval. Points": "174",
+        "Point Ratio": "0.87"
+    },
+    {
+        "Skill-Info": "Common Skills",
+        "Skill Name": "Sunny Days ○晴れの日○",
+        "Description": "Moderately increase performance in sunny weather.",
+        "Skill Points": "90",
+        "Eval. Points": "129",
+        "Point Ratio": "1.43"
+    },
+    {
+        "Skill-Info": "Common Skills",
+        "Skill Name": "Cloudy Days ◎曇りの日◎",
+        "Description": "Increase performance in cloudy weather.",
+        "Skill Points": "200",
+        "Eval. Points": "174",
+        "Point Ratio": "0.87"
+    },
+    {
+        "Skill-Info": "Common Skills",
+        "Skill Name": "Cloudy Days ○曇りの日○",
+        "Description": "Moderately increase performance in cloudy weather.",
+        "Skill Points": "90",
+        "Eval. Points": "129",
+        "Point Ratio": "1.43"
+    },
+    {
+        "Skill-Info": "Common Skills",
+        "Skill Name": "Rainy Days ◎雨の日◎",
+        "Description": "Increase performance in rainy weather.",
+        "Skill Points": "200",
+        "Eval. Points": "174",
+        "Point Ratio": "0.87"
+    },
+    {
+        "Skill-Info": "Common Skills",
+        "Skill Name": "Rainy Days ○雨の日○",
+        "Description": "Moderately increase performance in rainy weather.",
+        "Skill Points": "90",
+        "Eval. Points": "129",
+        "Point Ratio": "1.43"
+    },
+    {
+        "Skill-Info": "Common Skills",
+        "Skill Name": "Snowy Days ◎雪の日◎",
+        "Description": "Increase performance in snowy weather.",
+        "Skill Points": "200",
+        "Eval. Points": "174",
+        "Point Ratio": "0.87"
+    },
+    {
+        "Skill-Info": "Common Skills",
+        "Skill Name": "Snowy Days ○雪の日○",
+        "Description": "Moderately increase performance in snowy weather.",
+        "Skill Points": "90",
+        "Eval. Points": "129",
+        "Point Ratio": "1.43"
+    },
+    {
+        "Skill-Info": "Common Skills",
+        "Skill Name": "Inner Post Proficiency ◎内枠得意◎",
+        "Description": "Increase performance in brackets 1–3.",
+        "Skill Points": "200",
+        "Eval. Points": "174",
+        "Point Ratio": "0.87"
+    },
+    {
+        "Skill-Info": "Common Skills",
+        "Skill Name": "Inner Post Proficiency ○内枠得意○",
+        "Description": "Moderately increase performance in brackets 1–3.",
+        "Skill Points": "90",
+        "Eval. Points": "129",
+        "Point Ratio": "1.43"
+    },
+    {
+        "Skill-Info": "Common Skills",
+        "Skill Name": "Outer Post Proficiency ◎外枠得意◎",
+        "Description": "Increase performance in brackets 6–8.",
+        "Skill Points": "200",
+        "Eval. Points": "174",
+        "Point Ratio": "0.87"
+    },
+    {
+        "Skill-Info": "Common Skills",
+        "Skill Name": "Outer Post Proficiency ○外枠得意○",
+        "Description": "Moderately increase performance in brackets 6–8.",
+        "Skill Points": "90",
+        "Eval. Points": "129",
+        "Point Ratio": "1.43"
+    },
+    {
+        "Skill-Info": "Common Skills",
+        "Skill Name": "Maverick ◎おひとり様◎",
+        "Description": "Greatly increase performance when no other runners are using the same strategy.",
+        "Skill Points": "200",
+        "Eval. Points": "174",
+        "Point Ratio": "0.87"
+    },
+    {
+        "Skill-Info": "Common Skills",
+        "Skill Name": "Maverick ○おひとり様○",
+        "Description": "Increase performance when no other runners are using the same strategy.",
+        "Skill Points": "90",
+        "Eval. Points": "129",
+        "Point Ratio": "1.43"
+    },
+    {
+        "Skill-Info": "Common Skills",
+        "Skill Name": "Competitive Spirit ◎対抗意識◎",
+        "Description": "Increase performance when many other runners are using the same strategy.",
+        "Skill Points": "200",
+        "Eval. Points": "174",
+        "Point Ratio": "0.87"
+    },
+    {
+        "Skill-Info": "Common Skills",
+        "Skill Name": "Competitive Spirit ○対抗意識○",
+        "Description": "Moderately increase performance when many other runners are using the same strategy.",
+        "Skill Points": "90",
+        "Eval. Points": "129",
+        "Point Ratio": "1.43"
+    },
+    {
+        "Skill-Info": "Common Skills",
+        "Skill Name": "Target in Sight ◎徹底マーク◎",
+        "Description": "Increase performance when the favorite is using the same strategy.",
+        "Skill Points": "200",
+        "Eval. Points": "174",
+        "Point Ratio": "0.87"
+    },
+    {
+        "Skill-Info": "Common Skills",
+        "Skill Name": "Target in Sight ○徹底マーク○",
+        "Description": "Moderately increase performance when the favorite is using the same strategy.",
+        "Skill Points": "90",
+        "Eval. Points": "129",
+        "Point Ratio": "1.43"
+    },
+    {
+        "Skill-Info": "Common Skills",
+        "Skill Name": "Long Shot ◎伏兵◎",
+        "Description": "Increase performance when 4th favorite or below.",
+        "Skill Points": "200",
+        "Eval. Points": "174",
+        "Point Ratio": "0.87"
+    },
+    {
+        "Skill-Info": "Common Skills",
+        "Skill Name": "Long Shot ○伏兵○",
+        "Description": "Moderately increase performance when 4th favorite or below.",
+        "Skill Points": "90",
+        "Eval. Points": "129",
+        "Point Ratio": "1.43"
+    },
+    {
+        "Skill-Info": "Common Skills",
+        "Skill Name": "Corner Adept ○コーナー巧者○",
+        "Description": "Slightly increase velocity on a corner with skilled turning.",
+        "Skill Points": "180",
+        "Eval. Points": "217",
+        "Point Ratio": "1.21"
+    },
+    {
+        "Skill-Info": "Common Skills",
+        "Skill Name": "Corner Acceleration ○コーナー加速○",
+        "Description": "Slightly increase acceleration on a corner with masterful turning.",
+        "Skill Points": "180",
+        "Eval. Points": "217",
+        "Point Ratio": "1.21"
+    },
+    {
+        "Skill-Info": "Common Skills",
+        "Skill Name": "Corner Recovery ○コーナー回復○",
+        "Description": "Slightly recover endurance on a corner with efficient turning.",
+        "Skill Points": "170",
+        "Eval. Points": "217",
+        "Point Ratio": "1.28"
+    },
+    {
+        "Skill-Info": "Common Skills",
+        "Skill Name": "Straightaway Adept直線巧者",
+        "Description": "Slightly increase velocity on a straight.",
+        "Skill Points": "170",
+        "Eval. Points": "217",
+        "Point Ratio": "1.28"
+    },
+    {
+        "Skill-Info": "Common Skills",
+        "Skill Name": "Straightaway Acceleration直線加速",
+        "Description": "Slightly increase acceleration on a straight.",
+        "Skill Points": "170",
+        "Eval. Points": "217",
+        "Point Ratio": "1.28"
+    },
+    {
+        "Skill-Info": "Common Skills",
+        "Skill Name": "Straightaway Recovery直線回復",
+        "Description": "Slightly recover endurance on a straight.",
+        "Skill Points": "170",
+        "Eval. Points": "217",
+        "Point Ratio": "1.28"
+    },
+    {
+        "Skill-Info": "Common Skills",
+        "Skill Name": "Focus集中力",
+        "Description": "Slightly decrease time lost to slow starts.",
+        "Skill Points": "140",
+        "Eval. Points": "129",
+        "Point Ratio": "0.92"
+    },
+    {
+        "Skill-Info": "Common Skills",
+        "Skill Name": "Lay Low隠れ蓑",
+        "Description": "Slightly recover endurance when the way ahead is jammed early-race or mid-race.",
+        "Skill Points": "160",
+        "Eval. Points": "217",
+        "Point Ratio": "1.36"
+    },
+    {
+        "Skill-Info": "Common Skills",
+        "Skill Name": "Prudent Positioningポジションセンス",
+        "Description": "Increase navigation early-race.",
+        "Skill Points": "120",
+        "Eval. Points": "129",
+        "Point Ratio": "1.07"
+    },
+    {
+        "Skill-Info": "Common Skills",
+        "Skill Name": "Ramp Upペースアップ",
+        "Description": "Slightly increase velocity when passing another runner mid-race.",
+        "Skill Points": "170",
+        "Eval. Points": "217",
+        "Point Ratio": "1.28"
+    },
+    {
+        "Skill-Info": "Common Skills",
+        "Skill Name": "Pace Strategyペースキープ",
+        "Description": "Slightly recover endurance when passed by another runner mid-race.",
+        "Skill Points": "170",
+        "Eval. Points": "217",
+        "Point Ratio": "1.28"
+    },
+    {
+        "Skill-Info": "Common Skills",
+        "Skill Name": "Calm in a Crowdウマ込み冷静",
+        "Description": "Slightly recover endurance when surrounded mid-race.",
+        "Skill Points": "170",
+        "Eval. Points": "217",
+        "Point Ratio": "1.28"
+    },
+    {
+        "Skill-Info": "Common Skills",
+        "Skill Name": "Nimble Navigator垂れウマ回避",
+        "Description": "Slightly increase maneuverability when the way ahead is blocked in the last spurt.",
+        "Skill Points": "150",
+        "Eval. Points": "174",
+        "Point Ratio": "1.16"
+    },
+    {
+        "Skill-Info": "Common Skills",
+        "Skill Name": "Go with the Flow臨機応変",
+        "Description": "Moderately increase navigation late-race.",
+        "Skill Points": "120",
+        "Eval. Points": "129",
+        "Point Ratio": "1.07"
+    },
+    {
+        "Skill-Info": "Common Skills",
+        "Skill Name": "Homestretch Haste末脚",
+        "Description": "Slightly increase velocity in the last spurt.",
+        "Skill Points": "170",
+        "Eval. Points": "217",
+        "Point Ratio": "1.28"
+    },
+    {
+        "Skill-Info": "Common Skills",
+        "Skill Name": "Early Lead先駆け",
+        "Description": "Slightly increase ability to go to the front early-race. (Front Runner)",
+        "Skill Points": "120",
+        "Eval. Points": "217",
+        "Point Ratio": "1.81",
+        "type": "Front Runner"
+    },
+    {
+        "Skill-Info": "Common Skills",
+        "Skill Name": "Fast-Paced急ぎ足",
+        "Description": "Slightly increase ability to go to the front mid-race. (Front Runner)",
+        "Skill Points": "180",
+        "Eval. Points": "217",
+        "Point Ratio": "1.21",
+        "type": "Front Runner"
+    },
+    {
+        "Skill-Info": "Common Skills",
+        "Skill Name": "Final Push押し切り準備",
+        "Description": "Slightly increase ability to keep the lead on the final corner. (Front Runner)",
+        "Skill Points": "180",
+        "Eval. Points": "217",
+        "Point Ratio": "1.21",
+        "type": "Front Runner"
+    },
+    {
+        "Skill-Info": "Common Skills",
+        "Skill Name": "Stamina to Spareスタミナキープ",
+        "Description": "Slightly decrease fatigue upon approaching mid-race. (Pace Chaser)",
+        "Skill Points": "180",
+        "Eval. Points": "217",
+        "Point Ratio": "1.21",
+        "type": "Pace Chaser"
+    },
+    {
+        "Skill-Info": "Common Skills",
+        "Skill Name": "Preferred Position好位追走",
+        "Description": "Slightly decrease fatigue mid-race. (Pace Chaser)",
+        "Skill Points": "180",
+        "Eval. Points": "217",
+        "Point Ratio": "1.21",
+        "type": "Pace Chaser"
+    },
+    {
+        "Skill-Info": "Common Skills",
+        "Skill Name": "Prepared to Pass抜け出し準備",
+        "Description": "Slightly increase ability to break out of the pack on the final corner. (Pace Chaser)",
+        "Skill Points": "180",
+        "Eval. Points": "217",
+        "Point Ratio": "1.21",
+        "type": "Pace Chaser"
+    },
+    {
+        "Skill-Info": "Common Skills",
+        "Skill Name": "Position Pilfer位置取り押し上げ",
+        "Description": "Slightly increase velocity mid-race. (Late Surger)",
+        "Skill Points": "180",
+        "Eval. Points": "217",
+        "Point Ratio": "1.21",
+        "type": "Late Surger"
+    },
+    {
+        "Skill-Info": "Common Skills",
+        "Skill Name": "Slick Surge差し切り体勢",
+        "Description": "Slightly increase acceleration late-race. (Late Surger)",
+        "Skill Points": "180",
+        "Eval. Points": "217",
+        "Point Ratio": "1.21",
+        "type": "Late Surger"
+    },
+    {
+        "Skill-Info": "Common Skills",
+        "Skill Name": "Outer Swell外差し準備",
+        "Description": "Slightly increase velocity when passing another runner on the outside on the final corner. (Late Surger)",
+        "Skill Points": "180",
+        "Eval. Points": "217",
+        "Point Ratio": "1.21",
+        "type": "Late Surger"
+    },
+    {
+        "Skill-Info": "Common Skills",
+        "Skill Name": "Standing By後方待機",
+        "Description": "Slightly decrease fatigue mid-race. (End Closer)",
+        "Skill Points": "180",
+        "Eval. Points": "217",
+        "Point Ratio": "1.21",
+        "type": "End Closer"
+    },
+    {
+        "Skill-Info": "Common Skills",
+        "Skill Name": "Masterful Gambit仕掛け抜群",
+        "Description": "Slightly move up in preparation to close the gap when positioned toward the back late-race. (End Closer)",
+        "Skill Points": "180",
+        "Eval. Points": "217",
+        "Point Ratio": "1.21",
+        "type": "End Closer"
+    },
+    {
+        "Skill-Info": "Common Skills",
+        "Skill Name": "Straightaway Spurt直線一気",
+        "Description": "Slightly increase acceleration on a straight in the last spurt. (End Closer)",
+        "Skill Points": "180",
+        "Eval. Points": "217",
+        "Point Ratio": "1.21",
+        "type": "End Closer"
+    },
+    {
+        "Skill-Info": "Common Skills",
+        "Skill Name": "Sprinting Gearスプリントギア",
+        "Description": "Slightly increase acceleration on a straight. (Sprint)",
+        "Skill Points": "160",
+        "Eval. Points": "217",
+        "Point Ratio": "1.36",
+        "type": "Sprint"
+    },
+    {
+        "Skill-Info": "Common Skills",
+        "Skill Name": "Wait-and-See様子見",
+        "Description": "Slightly decrease fatigue and very slightly increase acceleration when positioned toward the back mid-race. (Sprint)",
+        "Skill Points": "160",
+        "Eval. Points": "217",
+        "Point Ratio": "1.36",
+        "type": "Sprint"
+    },
+    {
+        "Skill-Info": "Common Skills",
+        "Skill Name": "Gap Closer詰め寄り",
+        "Description": "Slightly increase spurting ability when positioned toward the back late-race. (Sprint)",
+        "Skill Points": "160",
+        "Eval. Points": "217",
+        "Point Ratio": "1.36",
+        "type": "Sprint"
+    },
+    {
+        "Skill-Info": "Common Skills",
+        "Skill Name": "Productive Plan積極策",
+        "Description": "Slightly widen the margin when positioned toward the front early-race. (Mile)",
+        "Skill Points": "160",
+        "Eval. Points": "217",
+        "Point Ratio": "1.36",
+        "type": "Mile"
+    },
+    {
+        "Skill-Info": "Common Skills",
+        "Skill Name": "Watchful Eye展開窺い",
+        "Description": "Slightly decrease fatigue, then very slightly decrease velocity of runners ahead when positioned toward the back upon approaching mid-race. (Mile)",
+        "Skill Points": "160",
+        "Eval. Points": "217",
+        "Point Ratio": "1.36",
+        "type": "Mile"
+    },
+    {
+        "Skill-Info": "Common Skills",
+        "Skill Name": "Updrafters上昇気流",
+        "Description": "Slightly increase passing ability when positioned toward the back late-race. (Mile)",
+        "Skill Points": "160",
+        "Eval. Points": "217",
+        "Point Ratio": "1.36",
+        "type": "Mile"
+    },
+    {
+        "Skill-Info": "Common Skills",
+        "Skill Name": "Rosy Outlook前途洋々",
+        "Description": "Slightly decrease fatigue when positioned toward the front mid-race. (Medium)",
+        "Skill Points": "160",
+        "Eval. Points": "217",
+        "Point Ratio": "1.36",
+        "type": "Medium"
+    },
+    {
+        "Skill-Info": "Common Skills",
+        "Skill Name": "Up-Tempoテンポアップ",
+        "Description": "Slightly increase positioning ability when positioned toward the front mid-race. (Medium)",
+        "Skill Points": "160",
+        "Eval. Points": "217",
+        "Point Ratio": "1.36",
+        "type": "Medium"
+    },
+    {
+        "Skill-Info": "Common Skills",
+        "Skill Name": "Steadfast食い下がり",
+        "Description": "Slightly increase ability to fight back when passed by another runner on the final corner. (Medium)",
+        "Skill Points": "160",
+        "Eval. Points": "217",
+        "Point Ratio": "1.36",
+        "type": "Medium"
+    },
+    {
+        "Skill-Info": "Common Skills",
+        "Skill Name": "Deep Breaths深呼吸",
+        "Description": "Slightly decrease fatigue by taking a breather upon entering a straight. (Long)",
+        "Skill Points": "160",
+        "Eval. Points": "217",
+        "Point Ratio": "1.36",
+        "type": "Long"
+    },
+    {
+        "Skill-Info": "Common Skills",
+        "Skill Name": "Inside Scoop内弁慶",
+        "Description": "Slightly increase velocity when near the inner rail on the final corner. (Long)",
+        "Skill Points": "160",
+        "Eval. Points": "217",
+        "Point Ratio": "1.36",
+        "type": "Long"
+    },
+    {
+        "Skill-Info": "Common Skills",
+        "Skill Name": "Extra Tank別腹タンク",
+        "Description": "Slightly regain the energy to run when close to exhausting strength. (Long)",
+        "Skill Points": "160",
+        "Eval. Points": "217",
+        "Point Ratio": "1.36",
+        "type": "Long"
+    },
+    {
+        "Skill-Info": "Common Skills",
+        "Skill Name": "Trick (Front)トリック（前）",
+        "Description": "Slightly increase fatigue for rushed runners behind when positioned toward the front mid-race.",
+        "Skill Points": "140",
+        "Eval. Points": "217",
+        "Point Ratio": "1.55"
+    },
+    {
+        "Skill-Info": "Common Skills",
+        "Skill Name": "Trick (Rear)トリック（後）",
+        "Description": "Slightly increase fatigue for rushed runners ahead when positioned toward the back mid-race.",
+        "Skill Points": "140",
+        "Eval. Points": "217",
+        "Point Ratio": "1.55"
+    },
+    {
+        "Skill-Info": "Common Skills",
+        "Skill Name": "Frenzied Front Runners逃げ駆け引き",
+        "Description": "Increase time needed for front runners to calm down when they become rushed.",
+        "Skill Points": "130",
+        "Eval. Points": "174",
+        "Point Ratio": "1.34"
+    },
+    {
+        "Skill-Info": "Common Skills",
+        "Skill Name": "Frenzied Pace Chasers先行駆け引き",
+        "Description": "Increase time needed for pace chasers to calm down when they become rushed.",
+        "Skill Points": "130",
+        "Eval. Points": "174",
+        "Point Ratio": "1.34"
+    },
+    {
+        "Skill-Info": "Common Skills",
+        "Skill Name": "Frenzied Late Surgers差し駆け引き",
+        "Description": "Increase time needed for late surgers to calm down when they become rushed.",
+        "Skill Points": "130",
+        "Eval. Points": "174",
+        "Point Ratio": "1.34"
+    },
+    {
+        "Skill-Info": "Common Skills",
+        "Skill Name": "Frenzied End Closers追込駆け引き",
+        "Description": "Increase time needed for end closers to calm down when they become rushed.",
+        "Skill Points": "130",
+        "Eval. Points": "174",
+        "Point Ratio": "1.34"
+    },
+    {
+        "Skill-Info": "Common Skills",
+        "Skill Name": "Subdued Front Runners逃げけん制",
+        "Description": "Slightly increase fatigue for front runners early-race.",
+        "Skill Points": "130",
+        "Eval. Points": "217",
+        "Point Ratio": "1.67"
+    },
+    {
+        "Skill-Info": "Common Skills",
+        "Skill Name": "Flustered Front Runners逃げ焦り",
+        "Description": "Slightly increase fatigue for front runners mid-race.",
+        "Skill Points": "130",
+        "Eval. Points": "217",
+        "Point Ratio": "1.67"
+    },
+    {
+        "Skill-Info": "Common Skills",
+        "Skill Name": "Hesitant Front Runners逃げためらい",
+        "Description": "Slightly decrease velocity of front runners late-race.",
+        "Skill Points": "130",
+        "Eval. Points": "217",
+        "Point Ratio": "1.67"
+    },
+    {
+        "Skill-Info": "Common Skills",
+        "Skill Name": "Subdued Pace Chasers先行けん制",
+        "Description": "Slightly increase fatigue for pace chasers early-race.",
+        "Skill Points": "130",
+        "Eval. Points": "217",
+        "Point Ratio": "1.67"
+    },
+    {
+        "Skill-Info": "Common Skills",
+        "Skill Name": "Flustered Pace Chasers先行焦り",
+        "Description": "Slightly increase fatigue for pace chasers mid-race.",
+        "Skill Points": "130",
+        "Eval. Points": "217",
+        "Point Ratio": "1.67"
+    },
+    {
+        "Skill-Info": "Common Skills",
+        "Skill Name": "Hesitant Pace Chasers先行ためらい",
+        "Description": "Slightly decrease velocity of pace chasers late-race.",
+        "Skill Points": "130",
+        "Eval. Points": "217",
+        "Point Ratio": "1.67"
+    },
+    {
+        "Skill-Info": "Common Skills",
+        "Skill Name": "Subdued Late Surgers差しけん制",
+        "Description": "Slightly increase fatigue for late surgers early-race.",
+        "Skill Points": "130",
+        "Eval. Points": "217",
+        "Point Ratio": "1.67"
+    },
+    {
+        "Skill-Info": "Common Skills",
+        "Skill Name": "Flustered Late Surgers差し焦り",
+        "Description": "Slightly increase fatigue for late surgers mid-race.",
+        "Skill Points": "130",
+        "Eval. Points": "217",
+        "Point Ratio": "1.67"
+    },
+    {
+        "Skill-Info": "Common Skills",
+        "Skill Name": "Hesitant Late Surgers差しためらい",
+        "Description": "Slightly decrease velocity of late surgers late-race.",
+        "Skill Points": "130",
+        "Eval. Points": "217",
+        "Point Ratio": "1.67"
+    },
+    {
+        "Skill-Info": "Common Skills",
+        "Skill Name": "Subdued End Closers追込けん制",
+        "Description": "Slightly increase fatigue for end closers early-race.",
+        "Skill Points": "130",
+        "Eval. Points": "217",
+        "Point Ratio": "1.67"
+    },
+    {
+        "Skill-Info": "Common Skills",
+        "Skill Name": "Flustered End Closers追込焦り",
+        "Description": "Slightly increase fatigue for end closers mid-race.",
+        "Skill Points": "130",
+        "Eval. Points": "217",
+        "Point Ratio": "1.67"
+    },
+    {
+        "Skill-Info": "Common Skills",
+        "Skill Name": "Hesitant End Closers追込ためらい",
+        "Description": "Slightly decrease velocity of end closers late-race.",
+        "Skill Points": "130",
+        "Eval. Points": "217",
+        "Point Ratio": "1.67"
+    },
+    {
+        "Skill-Info": "Common Skills",
+        "Skill Name": "Sprint Straightaways ◎短距離直線◎",
+        "Description": "Moderately increase velocity on a straight. (Sprint)",
+        "Skill Points": "210",
+        "Eval. Points": "262",
+        "Point Ratio": "1.25",
+        "type": "Sprint"
+    },
+    {
+        "Skill-Info": "Common Skills",
+        "Skill Name": "Sprint Straightaways ○短距離直線○",
+        "Description": "Slightly increase velocity on a straight. (Sprint)",
+        "Skill Points": "100",
+        "Eval. Points": "217",
+        "Point Ratio": "2.17",
+        "type": "Sprint"
+    },
+    {
+        "Skill-Info": "Common Skills",
+        "Skill Name": "Sprint Corners ◎短距離コーナー◎",
+        "Description": "Moderately increase velocity on a corner. (Sprint)",
+        "Skill Points": "210",
+        "Eval. Points": "262",
+        "Point Ratio": "1.25",
+        "type": "Sprint"
+    },
+    {
+        "Skill-Info": "Common Skills",
+        "Skill Name": "Sprint Corners ○短距離コーナー○",
+        "Description": "Slightly increase velocity on a corner. (Sprint)",
+        "Skill Points": "100",
+        "Eval. Points": "217",
+        "Point Ratio": "2.17",
+        "type": "Sprint"
+    },
+    {
+        "Skill-Info": "Common Skills",
+        "Skill Name": "Huge Lead大きなリード",
+        "Description": "Slightly increase ability to maintain the lead when leading by a large margin mid-race. (Sprint)",
+        "Skill Points": "170",
+        "Eval. Points": "262",
+        "Point Ratio": "1.54",
+        "type": "Sprint"
+    },
+    {
+        "Skill-Info": "Common Skills",
+        "Skill Name": "Countermeasure善後策",
+        "Description": "Slightly increase passing ability when positioned toward the front upon approaching late-race. (Sprint)",
+        "Skill Points": "160",
+        "Eval. Points": "217",
+        "Point Ratio": "1.36",
+        "type": "Sprint"
+    },
+    {
+        "Skill-Info": "Common Skills",
+        "Skill Name": "Meticulous Measures仕掛け準備",
+        "Description": "Moderately prepare to make for the finish line for a medium duration mid-race. (Sprint)",
+        "Skill Points": "140",
+        "Eval. Points": "174",
+        "Point Ratio": "1.24",
+        "type": "Sprint"
+    },
+    {
+        "Skill-Info": "Common Skills",
+        "Skill Name": "Intimidate後方釘付",
+        "Description": "Moderately intimidate runners behind when positioned toward the front early-race. (Sprint)",
+        "Skill Points": "170",
+        "Eval. Points": "262",
+        "Point Ratio": "1.54",
+        "type": "Sprint"
+    },
+    {
+        "Skill-Info": "Common Skills",
+        "Skill Name": "Stop Right There!抜け駆け禁止",
+        "Description": "Slightly cause panic in and very slightly dull movement for runners ahead when positioned toward the back early-race. (Sprint)",
+        "Skill Points": "170",
+        "Eval. Points": "262",
+        "Point Ratio": "1.54",
+        "type": "Sprint"
+    },
+    {
+        "Skill-Info": "Common Skills",
+        "Skill Name": "Mile Straightaways ◎マイル直線◎",
+        "Description": "Moderately increase velocity on a straight. (Mile)",
+        "Skill Points": "210",
+        "Eval. Points": "262",
+        "Point Ratio": "1.25",
+        "type": "Mile"
+    },
+    {
+        "Skill-Info": "Common Skills",
+        "Skill Name": "Mile Straightaways ○マイル直線○",
+        "Description": "Slightly increase velocity on a straight. (Mile)",
+        "Skill Points": "100",
+        "Eval. Points": "217",
+        "Point Ratio": "2.17",
+        "type": "Mile"
+    },
+    {
+        "Skill-Info": "Common Skills",
+        "Skill Name": "Mile Corners ◎マイルコーナー◎",
+        "Description": "Moderately increase velocity on a corner. (Mile)",
+        "Skill Points": "210",
+        "Eval. Points": "262",
+        "Point Ratio": "1.25",
+        "type": "Mile"
+    },
+    {
+        "Skill-Info": "Common Skills",
+        "Skill Name": "Mile Corners ○マイルコーナー○",
+        "Description": "Slightly increase velocity on a corner. (Mile)",
+        "Skill Points": "100",
+        "Eval. Points": "217",
+        "Point Ratio": "2.17",
+        "type": "Mile"
+    },
+    {
+        "Skill-Info": "Common Skills",
+        "Skill Name": "Shifting Gearsギアシフト",
+        "Description": "Slightly increase passing ability when positioned toward the front mid-race. (Mile)",
+        "Skill Points": "160",
+        "Eval. Points": "217",
+        "Point Ratio": "1.36",
+        "type": "Mile"
+    },
+    {
+        "Skill-Info": "Common Skills",
+        "Skill Name": "Accelerationアクセラレーション",
+        "Description": "Slightly increase acceleration when passing another runner mid-race. (Mile)",
+        "Skill Points": "160",
+        "Eval. Points": "217",
+        "Point Ratio": "1.36",
+        "type": "Mile"
+    },
+    {
+        "Skill-Info": "Common Skills",
+        "Skill Name": "Unyielding Spirit負けん気",
+        "Description": "Slightly increase passing ability. (Mile)",
+        "Skill Points": "120",
+        "Eval. Points": "217",
+        "Point Ratio": "1.81",
+        "type": "Mile"
+    },
+    {
+        "Skill-Info": "Common Skills",
+        "Skill Name": "Speed Eaterスピードイーター",
+        "Description": "Slightly steal velocity from runners behind when positioned toward the front mid-race. (Mile)",
+        "Skill Points": "160",
+        "Eval. Points": "217",
+        "Point Ratio": "1.36",
+        "type": "Mile"
+    },
+    {
+        "Skill-Info": "Common Skills",
+        "Skill Name": "Opening Gambit布石",
+        "Description": "Slightly dull movement for runners ahead when positioned toward the back early-race. (Mile)",
+        "Skill Points": "160",
+        "Eval. Points": "217",
+        "Point Ratio": "1.36",
+        "type": "Mile"
+    },
+    {
+        "Skill-Info": "Common Skills",
+        "Skill Name": "Medium Straightaways ◎中距離直線◎",
+        "Description": "Moderately increase velocity on a straight. (Medium)",
+        "Skill Points": "210",
+        "Eval. Points": "262",
+        "Point Ratio": "1.25",
+        "type": "Medium"
+    },
+    {
+        "Skill-Info": "Common Skills",
+        "Skill Name": "Medium Straightaways ○中距離直線○",
+        "Description": "Slightly increase velocity on a straight. (Medium)",
+        "Skill Points": "100",
+        "Eval. Points": "217",
+        "Point Ratio": "2.17",
+        "type": "Medium"
+    },
+    {
+        "Skill-Info": "Common Skills",
+        "Skill Name": "Medium Corners ◎中距離コーナー◎",
+        "Description": "Moderately increase velocity on a corner. (Medium)",
+        "Skill Points": "210",
+        "Eval. Points": "262",
+        "Point Ratio": "1.25",
+        "type": "Medium"
+    },
+    {
+        "Skill-Info": "Common Skills",
+        "Skill Name": "Medium Corners ○中距離コーナー○",
+        "Description": "Slightly increase velocity on a corner. (Medium)",
+        "Skill Points": "100",
+        "Eval. Points": "217",
+        "Point Ratio": "2.17",
+        "type": "Medium"
+    },
+    {
+        "Skill-Info": "Common Skills",
+        "Skill Name": "Hawkeyeホークアイ",
+        "Description": "Moderately widen field of view with heightened observation early-race. (Medium)",
+        "Skill Points": "110",
+        "Eval. Points": "129",
+        "Point Ratio": "1.17",
+        "type": "Medium"
+    },
+    {
+        "Skill-Info": "Common Skills",
+        "Skill Name": "Thunderbolt Stepイナズマステップ",
+        "Description": "Moderately avoid becoming surrounded for a medium duration when positioned toward the back mid-race. (Medium)",
+        "Skill Points": "140",
+        "Eval. Points": "174",
+        "Point Ratio": "1.24",
+        "type": "Medium"
+    },
+    {
+        "Skill-Info": "Common Skills",
+        "Skill Name": "Soft Step軽やかステップ",
+        "Description": "Slightly decrease fatigue when moving sideways. (Medium)",
+        "Skill Points": "160",
+        "Eval. Points": "217",
+        "Point Ratio": "1.36",
+        "type": "Medium"
+    },
+    {
+        "Skill-Info": "Common Skills",
+        "Skill Name": "Tether束縛",
+        "Description": "Slightly decrease velocity of runners ahead when positioned toward the back late-race. (Medium)",
+        "Skill Points": "160",
+        "Eval. Points": "217",
+        "Point Ratio": "1.36",
+        "type": "Medium"
+    },
+    {
+        "Skill-Info": "Common Skills",
+        "Skill Name": "Murmurささやき",
+        "Description": "Slightly disturb runners directly ahead mid-race. (Medium)",
+        "Skill Points": "160",
+        "Eval. Points": "217",
+        "Point Ratio": "1.36",
+        "type": "Medium"
+    },
+    {
+        "Skill-Info": "Common Skills",
+        "Skill Name": "Long Straightaways ◎長距離直線◎",
+        "Description": "Moderately increase velocity on a straight. (Long)",
+        "Skill Points": "210",
+        "Eval. Points": "262",
+        "Point Ratio": "1.25",
+        "type": "Long"
+    },
+    {
+        "Skill-Info": "Common Skills",
+        "Skill Name": "Long Straightaways ○長距離直線○",
+        "Description": "Slightly increase velocity on a straight. (Long)",
+        "Skill Points": "100",
+        "Eval. Points": "217",
+        "Point Ratio": "2.17",
+        "type": "Long"
+    },
+    {
+        "Skill-Info": "Common Skills",
+        "Skill Name": "Long Corners ◎長距離コーナー◎",
+        "Description": "Moderately increase velocity on a corner. (Long)",
+        "Skill Points": "210",
+        "Eval. Points": "262",
+        "Point Ratio": "1.25",
+        "type": "Long"
+    },
+    {
+        "Skill-Info": "Common Skills",
+        "Skill Name": "Long Corners ○長距離コーナー○",
+        "Description": "Slightly increase velocity on a corner. (Long)",
+        "Skill Points": "100",
+        "Eval. Points": "217",
+        "Point Ratio": "2.17",
+        "type": "Long"
+    },
+    {
+        "Skill-Info": "Common Skills",
+        "Skill Name": "Keeping the Leadリードキープ",
+        "Description": "Slightly increase ability to maintain the lead when leading by a fair margin mid-race. (Long)",
+        "Skill Points": "160",
+        "Eval. Points": "217",
+        "Point Ratio": "1.36",
+        "type": "Long"
+    },
+    {
+        "Skill-Info": "Common Skills",
+        "Skill Name": "Passing Proパス上手",
+        "Description": "Slightly decrease fatigue when determined to pass another runner. (Long)",
+        "Skill Points": "160",
+        "Eval. Points": "217",
+        "Point Ratio": "1.36",
+        "type": "Long"
+    },
+    {
+        "Skill-Info": "Common Skills",
+        "Skill Name": "Pressure追い上げ",
+        "Description": "Slightly increase velocity when passing another runner late-race. (Long)",
+        "Skill Points": "160",
+        "Eval. Points": "217",
+        "Point Ratio": "1.36",
+        "type": "Long"
+    },
+    {
+        "Skill-Info": "Common Skills",
+        "Skill Name": "Stamina Eaterスタミナイーター",
+        "Description": "Very slightly steal endurance from runners ahead when positioned toward the back mid-race. (Long)",
+        "Skill Points": "160",
+        "Eval. Points": "217",
+        "Point Ratio": "1.36",
+        "type": "Long"
+    },
+    {
+        "Skill-Info": "Common Skills",
+        "Skill Name": "Smoke Screen目くらまし",
+        "Description": "Moderately narrow the field of view for runners ahead late-race. (Long)",
+        "Skill Points": "110",
+        "Eval. Points": "129",
+        "Point Ratio": "1.17",
+        "type": "Long"
+    },
+    {
+        "Skill-Info": "Common Skills",
+        "Skill Name": "Front Runner Straightaways ◎逃げ直線◎",
+        "Description": "Moderately increase velocity on a straight. (Front Runner)",
+        "Skill Points": "270",
+        "Eval. Points": "262",
+        "Point Ratio": "0.97",
+        "type": "Front Runner"
+    },
+    {
+        "Skill-Info": "Common Skills",
+        "Skill Name": "Front Runner Straightaways ○逃げ直線○",
+        "Description": "Slightly increase velocity on a straight. (Front Runner)",
+        "Skill Points": "130",
+        "Eval. Points": "217",
+        "Point Ratio": "1.67",
+        "type": "Front Runner"
+    },
+    {
+        "Skill-Info": "Common Skills",
+        "Skill Name": "Front Runner Corners ◎逃げコーナー◎",
+        "Description": "Moderately increase velocity on a corner. (Front Runner)",
+        "Skill Points": "270",
+        "Eval. Points": "262",
+        "Point Ratio": "0.97",
+        "type": "Front Runner"
+    },
+    {
+        "Skill-Info": "Common Skills",
+        "Skill Name": "Front Runner Corners ○逃げコーナー○",
+        "Description": "Slightly increase velocity on a corner. (Front Runner)",
+        "Skill Points": "130",
+        "Eval. Points": "217",
+        "Point Ratio": "1.67",
+        "type": "Front Runner"
+    },
+    {
+        "Skill-Info": "Common Skills",
+        "Skill Name": "Dodging Danger危険回避",
+        "Description": "Moderately avoid becoming surrounded early-race. (Front Runner)",
+        "Skill Points": "110",
+        "Eval. Points": "129",
+        "Point Ratio": "1.17",
+        "type": "Front Runner"
+    },
+    {
+        "Skill-Info": "Common Skills",
+        "Skill Name": "Leader's Pride先頭プライド",
+        "Description": "Slightly increase ability to pass or challenge another runner early-race or mid-race. (Front Runner)",
+        "Skill Points": "180",
+        "Eval. Points": "217",
+        "Point Ratio": "1.21",
+        "type": "Front Runner"
+    },
+    {
+        "Skill-Info": "Common Skills",
+        "Skill Name": "Moxie勢い任せ",
+        "Description": "Slightly reduce fatigue on an uphill. (Front Runner)",
+        "Skill Points": "180",
+        "Eval. Points": "217",
+        "Point Ratio": "1.21",
+        "type": "Front Runner"
+    },
+    {
+        "Skill-Info": "Common Skills",
+        "Skill Name": "Second Wind二の矢",
+        "Description": "Slightly increase acceleration when not in the lead mid-race. (Front Runner)",
+        "Skill Points": "180",
+        "Eval. Points": "217",
+        "Point Ratio": "1.21",
+        "type": "Front Runner"
+    },
+    {
+        "Skill-Info": "Common Skills",
+        "Skill Name": "Restartリスタート",
+        "Description": "Slightly dull movement for runners ahead when not in the lead early-race. (Front Runner)",
+        "Skill Points": "130",
+        "Eval. Points": "217",
+        "Point Ratio": "1.67",
+        "type": "Front Runner"
+    },
+    {
+        "Skill-Info": "Common Skills",
+        "Skill Name": "Pace Chaser Straightaways ◎先行直線◎",
+        "Description": "Moderately increase velocity on a straight. (Pace Chaser)",
+        "Skill Points": "270",
+        "Eval. Points": "262",
+        "Point Ratio": "0.97",
+        "type": "Pace Chaser"
+    },
+    {
+        "Skill-Info": "Common Skills",
+        "Skill Name": "Pace Chaser Straightaways ○先行直線○",
+        "Description": "Slightly increase velocity on a straight. (Pace Chaser)",
+        "Skill Points": "130",
+        "Eval. Points": "217",
+        "Point Ratio": "1.67",
+        "type": "Pace Chaser"
+    },
+    {
+        "Skill-Info": "Common Skills",
+        "Skill Name": "Pace Chaser Corners ◎先行コーナー◎",
+        "Description": "Moderately increase velocity on a corner. (Pace Chaser)",
+        "Skill Points": "270",
+        "Eval. Points": "262",
+        "Point Ratio": "0.97",
+        "type": "Pace Chaser"
+    },
+    {
+        "Skill-Info": "Common Skills",
+        "Skill Name": "Pace Chaser Corners ○先行コーナー○",
+        "Description": "Slightly increase velocity on a corner. (Pace Chaser)",
+        "Skill Points": "130",
+        "Eval. Points": "217",
+        "Point Ratio": "1.67",
+        "type": "Pace Chaser"
+    },
+    {
+        "Skill-Info": "Common Skills",
+        "Skill Name": "Shrewd Step巧みなステップ",
+        "Description": "Slightly increase ability to navigate smoothly. (Pace Chaser)",
+        "Skill Points": "120",
+        "Eval. Points": "217",
+        "Point Ratio": "1.81",
+        "type": "Pace Chaser"
+    },
+    {
+        "Skill-Info": "Common Skills",
+        "Skill Name": "Straight Descent直滑降",
+        "Description": "Slightly improve running on a downhill. (Pace Chaser)",
+        "Skill Points": "120",
+        "Eval. Points": "217",
+        "Point Ratio": "1.81",
+        "type": "Pace Chaser"
+    },
+    {
+        "Skill-Info": "Common Skills",
+        "Skill Name": "Hydrate栄養補給",
+        "Description": "Slightly recover endurance mid-race. (Pace Chaser)",
+        "Skill Points": "180",
+        "Eval. Points": "217",
+        "Point Ratio": "1.21",
+        "type": "Pace Chaser"
+    },
+    {
+        "Skill-Info": "Common Skills",
+        "Skill Name": "Tactical Tweakまき直し",
+        "Description": "Slightly increase acceleration when positioned toward the back mid-race. (Pace Chaser)",
+        "Skill Points": "120",
+        "Eval. Points": "217",
+        "Point Ratio": "1.81",
+        "type": "Pace Chaser"
+    },
+    {
+        "Skill-Info": "Common Skills",
+        "Skill Name": "Disorientかく乱",
+        "Description": "Slightly narrow the field of view for runners behind when positioned toward the front late-race. (Pace Chaser)",
+        "Skill Points": "110",
+        "Eval. Points": "85",
+        "Point Ratio": "0.77",
+        "type": "Pace Chaser"
+    },
+    {
+        "Skill-Info": "Common Skills",
+        "Skill Name": "Late Surger Straightaways ◎差し直線◎",
+        "Description": "Moderately increase velocity on a straight. (Late Surger)",
+        "Skill Points": "270",
+        "Eval. Points": "262",
+        "Point Ratio": "0.97",
+        "type": "Late Surger"
+    },
+    {
+        "Skill-Info": "Common Skills",
+        "Skill Name": "Late Surger Straightaways ○差し直線○",
+        "Description": "Slightly increase velocity on a straight. (Late Surger)",
+        "Skill Points": "130",
+        "Eval. Points": "217",
+        "Point Ratio": "1.67",
+        "type": "Late Surger"
+    },
+    {
+        "Skill-Info": "Common Skills",
+        "Skill Name": "Late Surger Corners ◎差しコーナー◎",
+        "Description": "Moderately increase velocity on a corner. (Late Surger)",
+        "Skill Points": "270",
+        "Eval. Points": "262",
+        "Point Ratio": "0.97",
+        "type": "Late Surger"
+    },
+    {
+        "Skill-Info": "Common Skills",
+        "Skill Name": "Late Surger Corners ○差しコーナー○",
+        "Description": "Slightly increase velocity on a corner. (Late Surger)",
+        "Skill Points": "130",
+        "Eval. Points": "217",
+        "Point Ratio": "1.67",
+        "type": "Late Surger"
+    },
+    {
+        "Skill-Info": "Common Skills",
+        "Skill Name": "Fighterがんばり屋",
+        "Description": "Slightly increase acceleration for a medium duration when trying to pass another runner. (Late Surger)",
+        "Skill Points": "120",
+        "Eval. Points": "217",
+        "Point Ratio": "1.81",
+        "type": "Late Surger"
+    },
+    {
+        "Skill-Info": "Common Skills",
+        "Skill Name": "1,500,000 CC十万バリキ",
+        "Description": "Slightly increase velocity on an uphill. (Late Surger)",
+        "Skill Points": "120",
+        "Eval. Points": "217",
+        "Point Ratio": "1.81",
+        "type": "Late Surger"
+    },
+    {
+        "Skill-Info": "Common Skills",
+        "Skill Name": "A Small Breather小休憩",
+        "Description": "Slightly recover endurance late-race. (Late Surger)",
+        "Skill Points": "180",
+        "Eval. Points": "217",
+        "Point Ratio": "1.21",
+        "type": "Late Surger"
+    },
+    {
+        "Skill-Info": "Common Skills",
+        "Skill Name": "Studious読解力",
+        "Description": "Slightly widen field of view with heightened observation mid-race. (Late Surger)",
+        "Skill Points": "120",
+        "Eval. Points": "85",
+        "Point Ratio": "0.71",
+        "type": "Late Surger"
+    },
+    {
+        "Skill-Info": "Common Skills",
+        "Skill Name": "Sharp Gaze鋭い眼光",
+        "Description": "Slightly startle other runners late-race. (Late Surger)",
+        "Skill Points": "180",
+        "Eval. Points": "217",
+        "Point Ratio": "1.21",
+        "type": "Late Surger"
+    },
+    {
+        "Skill-Info": "Common Skills",
+        "Skill Name": "End Closer Straightaways ◎追込直線◎",
+        "Description": "Moderately increase velocity on a straight. (End Closer)",
+        "Skill Points": "270",
+        "Eval. Points": "262",
+        "Point Ratio": "0.97",
+        "type": "End Closer"
+    },
+    {
+        "Skill-Info": "Common Skills",
+        "Skill Name": "End Closer Straightaways ○追込直線○",
+        "Description": "Slightly increase velocity on a straight. (End Closer)",
+        "Skill Points": "130",
+        "Eval. Points": "217",
+        "Point Ratio": "1.67",
+        "type": "End Closer"
+    },
+    {
+        "Skill-Info": "Common Skills",
+        "Skill Name": "End Closer Corners ◎追込コーナー◎",
+        "Description": "Moderately increase velocity on a corner. (End Closer)",
+        "Skill Points": "270",
+        "Eval. Points": "262",
+        "Point Ratio": "0.97",
+        "type": "End Closer"
+    },
+    {
+        "Skill-Info": "Common Skills",
+        "Skill Name": "End Closer Corners ○追込コーナー○",
+        "Description": "Slightly increase velocity on a corner. (End Closer)",
+        "Skill Points": "130",
+        "Eval. Points": "217",
+        "Point Ratio": "1.67",
+        "type": "End Closer"
+    },
+    {
+        "Skill-Info": "Common Skills",
+        "Skill Name": "I Can See Right Through Youお見通し",
+        "Description": "Slightly widen field of view with situational awareness when moving sideways. (End Closer)",
+        "Skill Points": "110",
+        "Eval. Points": "85",
+        "Point Ratio": "0.77",
+        "type": "End Closer"
+    },
+    {
+        "Skill-Info": "Common Skills",
+        "Skill Name": "After-School Stroll下校の楽しみ",
+        "Description": "Slightly reduce fatigue on a downhill. (End Closer)",
+        "Skill Points": "170",
+        "Eval. Points": "217",
+        "Point Ratio": "1.28",
+        "type": "End Closer"
+    },
+    {
+        "Skill-Info": "Common Skills",
+        "Skill Name": "Levelheaded冷静",
+        "Description": "Slightly regain composure by calming down when the way ahead is jammed. (End Closer)",
+        "Skill Points": "180",
+        "Eval. Points": "217",
+        "Point Ratio": "1.21",
+        "type": "End Closer"
+    },
+    {
+        "Skill-Info": "Common Skills",
+        "Skill Name": "Strategist策士",
+        "Description": "Slightly widen field of view when positioned toward the back late-race. (End Closer)",
+        "Skill Points": "110",
+        "Eval. Points": "85",
+        "Point Ratio": "0.77",
+        "type": "End Closer"
+    },
+    {
+        "Skill-Info": "Common Skills",
+        "Skill Name": "Intense Gazeまなざし",
+        "Description": "Slightly unnerve runners in focus late-race. (End Closer)",
+        "Skill Points": "180",
+        "Eval. Points": "217",
+        "Point Ratio": "1.21",
+        "type": "End Closer"
+    },
+    {
+        "Skill-Info": "Common Skills",
+        "Skill Name": "Front Runner Savvy ◎逃げのコツ◎",
+        "Description": "Increase ability to get into a good position. (Front Runner)",
+        "Skill Points": "240",
+        "Eval. Points": "217",
+        "Point Ratio": "0.90",
+        "type": "Front Runner"
+    },
+    {
+        "Skill-Info": "Common Skills",
+        "Skill Name": "Front Runner Savvy ○逃げのコツ○",
+        "Description": "Moderately increase ability to get into a good position. (Front Runner)",
+        "Skill Points": "110",
+        "Eval. Points": "174",
+        "Point Ratio": "1.58",
+        "type": "Front Runner"
+    },
+    {
+        "Skill-Info": "Common Skills",
+        "Skill Name": "Pace Chaser Savvy ◎先行のコツ◎",
+        "Description": "Increase ability to get into a good position. (Pace Chaser)",
+        "Skill Points": "240",
+        "Eval. Points": "217",
+        "Point Ratio": "0.90",
+        "type": "Pace Chaser"
+    },
+    {
+        "Skill-Info": "Common Skills",
+        "Skill Name": "Pace Chaser Savvy ○先行のコツ○",
+        "Description": "Moderately increase ability to get into a good position. (Pace Chaser)",
+        "Skill Points": "110",
+        "Eval. Points": "174",
+        "Point Ratio": "1.58",
+        "type": "Pace Chaser"
+    },
+    {
+        "Skill-Info": "Common Skills",
+        "Skill Name": "Late Surger Savvy ◎差しのコツ◎",
+        "Description": "Increase ability to get into a good position. (Late Surger)",
+        "Skill Points": "240",
+        "Eval. Points": "217",
+        "Point Ratio": "0.90",
+        "type": "Late Surger"
+    },
+    {
+        "Skill-Info": "Common Skills",
+        "Skill Name": "Late Surger Savvy ○差しのコツ○",
+        "Description": "Moderately increase ability to get into a good position. (Late Surger)",
+        "Skill Points": "110",
+        "Eval. Points": "174",
+        "Point Ratio": "1.58",
+        "type": "Late Surger"
+    },
+    {
+        "Skill-Info": "Common Skills",
+        "Skill Name": "End Closer Savvy ◎追込のコツ◎",
+        "Description": "Increase ability to get into a good position. (End Closer)",
+        "Skill Points": "240",
+        "Eval. Points": "217",
+        "Point Ratio": "0.90",
+        "type": "End Closer"
+    },
+    {
+        "Skill-Info": "Common Skills",
+        "Skill Name": "End Closer Savvy ○追込のコツ○",
+        "Description": "Moderately increase ability to get into a good position. (End Closer)",
+        "Skill Points": "110",
+        "Eval. Points": "174",
+        "Point Ratio": "1.58",
+        "type": "End Closer"
+    },
+    {
+        "Skill-Info": "Common Skills",
+        "Skill Name": "Lucky Sevenラッキーセブン",
+        "Description": "Moderately good things may happen when in bracket 7.",
+        "Skill Points": "110",
+        "Eval. Points": "174",
+        "Point Ratio": "1.58"
+    },
+    {
+        "Skill-Info": "Common Skills",
+        "Skill Name": "Triple 7sスリーセブン",
+        "Description": "Slightly gain energy with 777m remaining.",
+        "Skill Points": "160",
+        "Eval. Points": "217",
+        "Point Ratio": "1.36"
+    },
+    {
+        "Skill-Info": "Common Skills",
+        "Skill Name": "Highlander登山家",
+        "Description": "Slightly improve running on an uphill.",
+        "Skill Points": "160",
+        "Eval. Points": "217",
+        "Point Ratio": "1.36"
+    },
+    {
+        "Skill-Info": "Common Skills",
+        "Skill Name": "Uma Stanウマ好み",
+        "Description": "Slightly increase velocity when close to many runners.",
+        "Skill Points": "160",
+        "Eval. Points": "217",
+        "Point Ratio": "1.36"
+    },
+    {
+        "Skill-Info": "Common Skills",
+        "Skill Name": "Groundwork地固め",
+        "Description": "Slightly increase acceleration after activating many skills early-race.",
+        "Skill Points": "100",
+        "Eval. Points": "217",
+        "Point Ratio": "2.17"
+    },
+    {
+        "Skill-Info": "Common Skills",
+        "Skill Name": "Tail Held High尻尾上がり",
+        "Description": "Slightly increase velocity after activating many skills mid-race.",
+        "Skill Points": "100",
+        "Eval. Points": "217",
+        "Point Ratio": "2.17"
+    },
+    {
+        "Skill-Info": "Common Skills",
+        "Skill Name": "Shake It Outふり絞り",
+        "Description": "Slightly recover endurance after activating many skills late-race.",
+        "Skill Points": "100",
+        "Eval. Points": "217",
+        "Point Ratio": "2.17"
+    },
+    {
+        "Skill-Info": "Common Skills",
+        "Skill Name": "Sympathyシンパシー",
+        "Description": "Moderately increase performance when many runners share a sympathetic heart.",
+        "Skill Points": "70",
+        "Eval. Points": "129",
+        "Point Ratio": "1.84"
+    },
+    {
+        "Skill-Info": "Common Skills",
+        "Skill Name": "Lone Wolf一匹狼",
+        "Description": "Moderately increase performance when no other runners have the heart of a lone wolf.",
+        "Skill Points": "70",
+        "Eval. Points": "129",
+        "Point Ratio": "1.84"
+    },
+    {
+        "Skill-Info": "Common Skills",
+        "Skill Name": "Slipstreamスリップストリーム",
+        "Description": "Slightly decrease wind resistance when following directly behind another runner.",
+        "Skill Points": "160",
+        "Eval. Points": "217",
+        "Point Ratio": "1.36"
+    },
+    {
+        "Skill-Info": "Common Skills",
+        "Skill Name": "Playtime's Over!遊びはおしまいっ！",
+        "Description": "Slightly increase velocity when followed by another runner directly behind for a long time.",
+        "Skill Points": "160",
+        "Eval. Points": "217",
+        "Point Ratio": "1.36"
+    },
+    {
+        "Skill-Info": "Common Skills",
+        "Skill Name": "Top Pickレコメンド",
+        "Description": "Slightly increase velocity when engaged in a challenge mid-race. (Dirt)",
+        "Skill Points": "180",
+        "Eval. Points": "217",
+        "Point Ratio": "1.21",
+        "type": "Dirt"
+    },
+    {
+        "Skill-Info": "Common Skills",
+        "Skill Name": "Forward, March!前列狙い",
+        "Description": "Moderately prepare to aim for the front late-race. (Dirt)",
+        "Skill Points": "140",
+        "Eval. Points": "174",
+        "Point Ratio": "1.24",
+        "type": "Dirt"
+    },
+    {
+        "Skill-Info": "Common Skills",
+        "Skill Name": "Be Still静かな呼吸",
+        "Description": "Slightly recover endurance when positioned toward the back upon approaching mid-race. (Late Surger)",
+        "Skill Points": "180",
+        "Eval. Points": "217",
+        "Point Ratio": "1.21",
+        "type": "Late Surger"
+    },
+    {
+        "Skill-Info": "Common Skills",
+        "Skill Name": "All I've Gotありったけ",
+        "Description": "Slightly increase velocity when well-positioned on a straight in the last spurt. (Medium)",
+        "Skill Points": "160",
+        "Eval. Points": "217",
+        "Point Ratio": "1.36",
+        "type": "Medium"
+    },
+    {
+        "Skill-Info": "Common Skills",
+        "Skill Name": "Head-On真っ向勝負",
+        "Description": "Slightly increase acceleration when positioned toward the front late-race. (Pace Chaser)",
+        "Skill Points": "180",
+        "Eval. Points": "217",
+        "Point Ratio": "1.21",
+        "type": "Pace Chaser"
+    },
+    {
+        "Skill-Info": "Common Skills",
+        "Skill Name": "Early Start早仕掛け",
+        "Description": "Very slightly increase velocity for a medium duration when positioned toward the back mid-race. (End Closer)",
+        "Skill Points": "180",
+        "Eval. Points": "217",
+        "Point Ratio": "1.21",
+        "type": "End Closer"
+    },
+    {
+        "Skill-Info": "Common Skills",
+        "Skill Name": "Risky Businessあやしげな作戦",
+        "Description": "Moderately increase velocity in the second half of the race, but also greatly increase fatigue sometimes.",
+        "Skill Points": "120",
+        "Eval. Points": "129",
+        "Point Ratio": "1.07"
+    },
+    {
+        "Skill-Info": "Common Skills",
+        "Skill Name": "Ignited Spirit SPDアオハル点火・速",
+        "Description": "Burn bright with team spirit, slightly increasing velocity in proportion to the total Speed of racing team members mid-race.",
+        "Skill Points": "200",
+        "Eval. Points": "263",
+        "Point Ratio": "1.31"
+    },
+    {
+        "Skill-Info": "Common Skills",
+        "Skill Name": "Ignited Spirit STAアオハル点火・体",
+        "Description": "Burn bright with team spirit, slightly recovering endurance in proportion to the total Stamina of racing team members mid-race.",
+        "Skill Points": "200",
+        "Eval. Points": "263",
+        "Point Ratio": "1.31"
+    },
+    {
+        "Skill-Info": "Common Skills",
+        "Skill Name": "Ignited Spirit PWRアオハル点火・力",
+        "Description": "Burn bright with team spirit, slightly increasing acceleration in proportion to the total Power of racing team members late-race.",
+        "Skill Points": "200",
+        "Eval. Points": "263",
+        "Point Ratio": "1.31"
+    },
+    {
+        "Skill-Info": "Common Skills",
+        "Skill Name": "Ignited Spirit GUTSアオハル点火・根",
+        "Description": "Burn bright with team spirit, very slightly increasing vigor in proportion to the total Guts of racing team members late-race.",
+        "Skill Points": "200",
+        "Eval. Points": "263",
+        "Point Ratio": "1.31"
+    },
+    {
+        "Skill-Info": "Common Skills",
+        "Skill Name": "Ignited Spirit WITアオハル点火・賢",
+        "Description": "Burn bright with team spirit, slightly increasing strategic navigation for a medium duration in proportion to the total Wit of racing team members early-race.",
+        "Skill Points": "200",
+        "Eval. Points": "263",
+        "Point Ratio": "1.31"
+    },
+    {
+        "Skill-Info": "Common Skills",
+        "Skill Name": "Unquenched Thirst癒えない渇き",
+        "Description": "Moderately increase performance with the desire to race.",
+        "Skill Points": "0",
+        "Eval. Points": "0",
+        "Point Ratio": "0.00"
+    },
+    {
+        "Skill-Info": "Rare Skills",
+        "Skill Name": "Runaway大逃げ",
+        "Description": "Attempt to gain an especially large lead and keep it until the finish. (Front Runner)",
+        "Skill Points": "200",
+        "Eval. Points": "370",
+        "Point Ratio": "1.85",
+        "type": "Front Runner"
+    },
+    {
+        "Skill-Info": "Rare Skills",
+        "Skill Name": "Professor of Curvature弧線のプロフェッサー",
+        "Description": "Increase velocity on a corner with skilled turning.",
+        "Skill Points": "360",
+        "Eval. Points": "508",
+        "Point Ratio": "1.41"
+    },
+    {
+        "Skill-Info": "Rare Skills",
+        "Skill Name": "Corner Connoisseur曲線のソムリエ",
+        "Description": "Increase acceleration on a corner with masterful turning.",
+        "Skill Points": "360",
+        "Eval. Points": "508",
+        "Point Ratio": "1.41"
+    },
+    {
+        "Skill-Info": "Rare Skills",
+        "Skill Name": "Swinging Maestro円弧のマエストロ",
+        "Description": "Recover endurance on a corner with efficient turning.",
+        "Skill Points": "340",
+        "Eval. Points": "508",
+        "Point Ratio": "1.49"
+    },
+    {
+        "Skill-Info": "Rare Skills",
+        "Skill Name": "Beeline Burstハヤテ一文字",
+        "Description": "Increase velocity on a straight.",
+        "Skill Points": "340",
+        "Eval. Points": "508",
+        "Point Ratio": "1.49"
+    },
+    {
+        "Skill-Info": "Rare Skills",
+        "Skill Name": "Rushing Gale!一陣の風",
+        "Description": "Increase acceleration on a straight.",
+        "Skill Points": "340",
+        "Eval. Points": "508",
+        "Point Ratio": "1.49"
+    },
+    {
+        "Skill-Info": "Rare Skills",
+        "Skill Name": "Breath of Fresh Air好転一息",
+        "Description": "Recover endurance on a straight.",
+        "Skill Points": "340",
+        "Eval. Points": "508",
+        "Point Ratio": "1.49"
+    },
+    {
+        "Skill-Info": "Rare Skills",
+        "Skill Name": "Concentrationコンセントレーション",
+        "Description": "Decrease time lost to slow starts.",
+        "Skill Points": "280",
+        "Eval. Points": "394",
+        "Point Ratio": "1.41"
+    },
+    {
+        "Skill-Info": "Rare Skills",
+        "Skill Name": "Iron Will鋼の意志",
+        "Description": "Recover endurance when the way ahead is jammed early-race or mid-race.",
+        "Skill Points": "320",
+        "Eval. Points": "508",
+        "Point Ratio": "1.59"
+    },
+    {
+        "Skill-Info": "Rare Skills",
+        "Skill Name": "Center Stage注目の踊り子",
+        "Description": "Greatly increase navigation early-race.",
+        "Skill Points": "240",
+        "Eval. Points": "334",
+        "Point Ratio": "1.39"
+    },
+    {
+        "Skill-Info": "Rare Skills",
+        "Skill Name": "It's On!アガッてきた！",
+        "Description": "Increase velocity when passing another runner mid-race.",
+        "Skill Points": "340",
+        "Eval. Points": "508",
+        "Point Ratio": "1.49"
+    },
+    {
+        "Skill-Info": "Rare Skills",
+        "Skill Name": "Indomitable不屈の心",
+        "Description": "Recover endurance when passed by another runner mid-race.",
+        "Skill Points": "340",
+        "Eval. Points": "508",
+        "Point Ratio": "1.49"
+    },
+    {
+        "Skill-Info": "Rare Skills",
+        "Skill Name": "Unruffledどこ吹く風",
+        "Description": "Recover endurance when surrounded mid-race.",
+        "Skill Points": "340",
+        "Eval. Points": "508",
+        "Point Ratio": "1.49"
+    },
+    {
+        "Skill-Info": "Rare Skills",
+        "Skill Name": "No Stopping Me!ノンストップガール",
+        "Description": "Increase maneuverability when the way ahead is blocked in the last spurt.",
+        "Skill Points": "300",
+        "Eval. Points": "394",
+        "Point Ratio": "1.31"
+    },
+    {
+        "Skill-Info": "Rare Skills",
+        "Skill Name": "Lane Legerdemainレーンの魔術師",
+        "Description": "Increase navigation late-race.",
+        "Skill Points": "240",
+        "Eval. Points": "334",
+        "Point Ratio": "1.39"
+    },
+    {
+        "Skill-Info": "Rare Skills",
+        "Skill Name": "In Body and Mind全身全霊",
+        "Description": "Increase velocity in the last spurt.",
+        "Skill Points": "340",
+        "Eval. Points": "508",
+        "Point Ratio": "1.49"
+    },
+    {
+        "Skill-Info": "Rare Skills",
+        "Skill Name": "Taking the Lead先手必勝",
+        "Description": "Increase ability to go to the front early-race. (Front Runner)",
+        "Skill Points": "240",
+        "Eval. Points": "334",
+        "Point Ratio": "1.39",
+        "type": "Front Runner"
+    },
+    {
+        "Skill-Info": "Rare Skills",
+        "Skill Name": "Escape Artist脱出術",
+        "Description": "Increase ability to go to the front mid-race. (Front Runner)",
+        "Skill Points": "360",
+        "Eval. Points": "508",
+        "Point Ratio": "1.41",
+        "type": "Front Runner"
+    },
+    {
+        "Skill-Info": "Rare Skills",
+        "Skill Name": "Unrestrained逃亡者",
+        "Description": "Increase ability to keep the lead on the final corner. (Front Runner)",
+        "Skill Points": "360",
+        "Eval. Points": "508",
+        "Point Ratio": "1.41",
+        "type": "Front Runner"
+    },
+    {
+        "Skill-Info": "Rare Skills",
+        "Skill Name": "Calm and Collected余裕綽々",
+        "Description": "Decrease fatigue upon approaching mid-race. (Pace Chaser)",
+        "Skill Points": "360",
+        "Eval. Points": "508",
+        "Point Ratio": "1.41",
+        "type": "Pace Chaser"
+    },
+    {
+        "Skill-Info": "Rare Skills",
+        "Skill Name": "Race Plannerレースプランナー",
+        "Description": "Decrease fatigue mid-race. (Pace Chaser)",
+        "Skill Points": "360",
+        "Eval. Points": "508",
+        "Point Ratio": "1.41",
+        "type": "Pace Chaser"
+    },
+    {
+        "Skill-Info": "Rare Skills",
+        "Skill Name": "Speed Starスピードスター",
+        "Description": "Increase ability to break out of the pack on the final corner. (Pace Chaser)",
+        "Skill Points": "360",
+        "Eval. Points": "508",
+        "Point Ratio": "1.41",
+        "type": "Pace Chaser"
+    },
+    {
+        "Skill-Info": "Rare Skills",
+        "Skill Name": "Fast & Furious迅速果断",
+        "Description": "Increase velocity mid-race. (Late Surger)",
+        "Skill Points": "360",
+        "Eval. Points": "508",
+        "Point Ratio": "1.41",
+        "type": "Late Surger"
+    },
+    {
+        "Skill-Info": "Rare Skills",
+        "Skill Name": "On Your Left!乗り換え上手",
+        "Description": "Increase acceleration late-race. (Late Surger)",
+        "Skill Points": "360",
+        "Eval. Points": "508",
+        "Point Ratio": "1.41",
+        "type": "Late Surger"
+    },
+    {
+        "Skill-Info": "Rare Skills",
+        "Skill Name": "Rising Dragon昇り龍",
+        "Description": "Increase velocity when passing another runner on the outside on the final corner. (Late Surger)",
+        "Skill Points": "360",
+        "Eval. Points": "508",
+        "Point Ratio": "1.41",
+        "type": "Late Surger"
+    },
+    {
+        "Skill-Info": "Rare Skills",
+        "Skill Name": "Sleeping Lion眠れる獅子",
+        "Description": "Decrease fatigue mid-race. (End Closer)",
+        "Skill Points": "360",
+        "Eval. Points": "508",
+        "Point Ratio": "1.41",
+        "type": "End Closer"
+    },
+    {
+        "Skill-Info": "Rare Skills",
+        "Skill Name": "Sturm und Drang疾風怒濤",
+        "Description": "Move up in preparation to close the gap when positioned toward the back late-race. (End Closer)",
+        "Skill Points": "360",
+        "Eval. Points": "508",
+        "Point Ratio": "1.41",
+        "type": "End Closer"
+    },
+    {
+        "Skill-Info": "Rare Skills",
+        "Skill Name": "Encroaching Shadow迫る影",
+        "Description": "Increase acceleration on a straight in the last spurt. (End Closer)",
+        "Skill Points": "360",
+        "Eval. Points": "508",
+        "Point Ratio": "1.41",
+        "type": "End Closer"
+    },
+    {
+        "Skill-Info": "Rare Skills",
+        "Skill Name": "Turbo Sprintスプリントターボ",
+        "Description": "Increase acceleration on a straight. (Sprint)",
+        "Skill Points": "320",
+        "Eval. Points": "508",
+        "Point Ratio": "1.59",
+        "type": "Sprint"
+    },
+    {
+        "Skill-Info": "Rare Skills",
+        "Skill Name": "Blinding Flash電撃の煌めき",
+        "Description": "Increase spurting ability when positioned toward the back late-race. (Sprint)",
+        "Skill Points": "320",
+        "Eval. Points": "508",
+        "Point Ratio": "1.59",
+        "type": "Sprint"
+    },
+    {
+        "Skill-Info": "Rare Skills",
+        "Skill Name": "Mile Mavenマイルの支配者",
+        "Description": "Widen the margin when positioned toward the front early-race. (Mile)",
+        "Skill Points": "320",
+        "Eval. Points": "508",
+        "Point Ratio": "1.59",
+        "type": "Mile"
+    },
+    {
+        "Skill-Info": "Rare Skills",
+        "Skill Name": "Keen Eye慧眼",
+        "Description": "Decrease fatigue, then moderately decrease velocity of runners ahead when positioned toward the back upon approaching mid-race. (Mile)",
+        "Skill Points": "320",
+        "Eval. Points": "508",
+        "Point Ratio": "1.59",
+        "type": "Mile"
+    },
+    {
+        "Skill-Info": "Rare Skills",
+        "Skill Name": "Furious Feat豪脚",
+        "Description": "Increase passing ability when positioned toward the back late-race. (Mile)",
+        "Skill Points": "320",
+        "Eval. Points": "508",
+        "Point Ratio": "1.59",
+        "type": "Mile"
+    },
+    {
+        "Skill-Info": "Rare Skills",
+        "Skill Name": "Trackblazer切り開く者",
+        "Description": "Decrease fatigue when positioned toward the front mid-race. (Medium)",
+        "Skill Points": "320",
+        "Eval. Points": "508",
+        "Point Ratio": "1.59",
+        "type": "Medium"
+    },
+    {
+        "Skill-Info": "Rare Skills",
+        "Skill Name": "Killer Tunesキラーチューン",
+        "Description": "Increase positioning ability when positioned toward the front mid-race. (Medium)",
+        "Skill Points": "320",
+        "Eval. Points": "508",
+        "Point Ratio": "1.59",
+        "type": "Medium"
+    },
+    {
+        "Skill-Info": "Rare Skills",
+        "Skill Name": "Unyielding勝利への執念",
+        "Description": "Increase ability to fight back when passed by another runner on the final corner. (Medium)",
+        "Skill Points": "320",
+        "Eval. Points": "508",
+        "Point Ratio": "1.59",
+        "type": "Medium"
+    },
+    {
+        "Skill-Info": "Rare Skills",
+        "Skill Name": "Cooldownクールダウン",
+        "Description": "Decrease fatigue by taking a breather upon entering a straight. (Long)",
+        "Skill Points": "320",
+        "Eval. Points": "508",
+        "Point Ratio": "1.59",
+        "type": "Long"
+    },
+    {
+        "Skill-Info": "Rare Skills",
+        "Skill Name": "Innate Experience内的体験",
+        "Description": "Increase velocity when near the inner rail on the final corner. (Long)",
+        "Skill Points": "320",
+        "Eval. Points": "508",
+        "Point Ratio": "1.59",
+        "type": "Long"
+    },
+    {
+        "Skill-Info": "Rare Skills",
+        "Skill Name": "Adrenaline Rush火事場のバ鹿力",
+        "Description": "Regain the energy to run when close to exhausting strength. (Long)",
+        "Skill Points": "320",
+        "Eval. Points": "508",
+        "Point Ratio": "1.59",
+        "type": "Long"
+    },
+    {
+        "Skill-Info": "Rare Skills",
+        "Skill Name": "Tantalizing Trick見惚れるトリック",
+        "Description": "Increase fatigue for rushed runners behind when positioned toward the front mid-race.",
+        "Skill Points": "280",
+        "Eval. Points": "508",
+        "Point Ratio": "1.81"
+    },
+    {
+        "Skill-Info": "Rare Skills",
+        "Skill Name": "Staggering Lead圧倒的リード",
+        "Description": "Increase ability to maintain the lead when leading by a large margin mid-race. (Sprint)",
+        "Skill Points": "340",
+        "Eval. Points": "508",
+        "Point Ratio": "1.49",
+        "type": "Sprint"
+    },
+    {
+        "Skill-Info": "Rare Skills",
+        "Skill Name": "Plan XプランX",
+        "Description": "Increase passing ability when positioned toward the front upon approaching late-race. (Sprint)",
+        "Skill Points": "320",
+        "Eval. Points": "508",
+        "Point Ratio": "1.59",
+        "type": "Sprint"
+    },
+    {
+        "Skill-Info": "Rare Skills",
+        "Skill Name": "Perfect Prep!準備万全！",
+        "Description": "Prepare to make for the finish line for a medium duration mid-race. (Sprint)",
+        "Skill Points": "280",
+        "Eval. Points": "394",
+        "Point Ratio": "1.41",
+        "type": "Sprint"
+    },
+    {
+        "Skill-Info": "Rare Skills",
+        "Skill Name": "Adored by All悩殺術",
+        "Description": "Intimidate runners behind when positioned toward the front early-race. (Sprint)",
+        "Skill Points": "340",
+        "Eval. Points": "508",
+        "Point Ratio": "1.49",
+        "type": "Sprint"
+    },
+    {
+        "Skill-Info": "Rare Skills",
+        "Skill Name": "You've Got No Shot逃亡禁止令",
+        "Description": "Cause panic in and moderately dull movement for runners ahead when positioned toward the back early-race. (Sprint)",
+        "Skill Points": "340",
+        "Eval. Points": "508",
+        "Point Ratio": "1.49",
+        "type": "Sprint"
+    },
+    {
+        "Skill-Info": "Rare Skills",
+        "Skill Name": "Changing Gearsギアチェンジ",
+        "Description": "Increase passing ability when positioned toward the front mid-race. (Mile)",
+        "Skill Points": "320",
+        "Eval. Points": "508",
+        "Point Ratio": "1.59",
+        "type": "Mile"
+    },
+    {
+        "Skill-Info": "Rare Skills",
+        "Skill Name": "Step on the Gas!アクセル全開！",
+        "Description": "Increase acceleration when passing another runner mid-race. (Mile)",
+        "Skill Points": "320",
+        "Eval. Points": "508",
+        "Point Ratio": "1.59",
+        "type": "Mile"
+    },
+    {
+        "Skill-Info": "Rare Skills",
+        "Skill Name": "Big-Sisterly姉御肌",
+        "Description": "Increase passing ability. (Mile)",
+        "Skill Points": "240",
+        "Eval. Points": "334",
+        "Point Ratio": "1.39",
+        "type": "Mile"
+    },
+    {
+        "Skill-Info": "Rare Skills",
+        "Skill Name": "Greed for Speedスピードグリード",
+        "Description": "Moderately steal velocity from runners behind when positioned toward the front mid-race. (Mile)",
+        "Skill Points": "320",
+        "Eval. Points": "461",
+        "Point Ratio": "1.44",
+        "type": "Mile"
+    },
+    {
+        "Skill-Info": "Rare Skills",
+        "Skill Name": "Battle Formation布陣",
+        "Description": "Dull movement for runners ahead when positioned toward the back early-race. (Mile)",
+        "Skill Points": "320",
+        "Eval. Points": "508",
+        "Point Ratio": "1.59",
+        "type": "Mile"
+    },
+    {
+        "Skill-Info": "Rare Skills",
+        "Skill Name": "Clairvoyance千里眼",
+        "Description": "Widen field of view with heightened observation early-race. (Medium)",
+        "Skill Points": "220",
+        "Eval. Points": "334",
+        "Point Ratio": "1.52",
+        "type": "Medium"
+    },
+    {
+        "Skill-Info": "Rare Skills",
+        "Skill Name": "Lightning Stepライトニングステップ",
+        "Description": "Avoid becoming surrounded for a medium duration when positioned toward the back mid-race. (Medium)",
+        "Skill Points": "280",
+        "Eval. Points": "394",
+        "Point Ratio": "1.41",
+        "type": "Medium"
+    },
+    {
+        "Skill-Info": "Rare Skills",
+        "Skill Name": "Miraculous Step神業ステップ",
+        "Description": "Decrease fatigue when moving sideways. (Medium)",
+        "Skill Points": "320",
+        "Eval. Points": "508",
+        "Point Ratio": "1.59",
+        "type": "Medium"
+    },
+    {
+        "Skill-Info": "Rare Skills",
+        "Skill Name": "Dominator独占力",
+        "Description": "Decrease velocity of runners ahead when positioned toward the back late-race. (Medium)",
+        "Skill Points": "320",
+        "Eval. Points": "508",
+        "Point Ratio": "1.59",
+        "type": "Medium"
+    },
+    {
+        "Skill-Info": "Rare Skills",
+        "Skill Name": "Mystifying Murmur魅惑のささやき",
+        "Description": "Disturb runners directly ahead mid-race. (Medium)",
+        "Skill Points": "320",
+        "Eval. Points": "508",
+        "Point Ratio": "1.59",
+        "type": "Medium"
+    },
+    {
+        "Skill-Info": "Rare Skills",
+        "Skill Name": "Vanguard Spirit先陣の心得",
+        "Description": "Increase ability to maintain the lead when leading by a fair margin mid-race. (Long)",
+        "Skill Points": "320",
+        "Eval. Points": "508",
+        "Point Ratio": "1.59",
+        "type": "Long"
+    },
+    {
+        "Skill-Info": "Rare Skills",
+        "Skill Name": "Overwhelming Pressure怒涛の追い上げ",
+        "Description": "Increase velocity when passing another runner late-race. (Long)",
+        "Skill Points": "320",
+        "Eval. Points": "508",
+        "Point Ratio": "1.59",
+        "type": "Long"
+    },
+    {
+        "Skill-Info": "Rare Skills",
+        "Skill Name": "Stamina Siphonスタミナグリード",
+        "Description": "Slightly steal endurance from runners ahead when positioned toward the back mid-race. (Long)",
+        "Skill Points": "320",
+        "Eval. Points": "461",
+        "Point Ratio": "1.44",
+        "type": "Long"
+    },
+    {
+        "Skill-Info": "Rare Skills",
+        "Skill Name": "Illusionist奇術師",
+        "Description": "Narrow the field of view for runners ahead late-race. (Long)",
+        "Skill Points": "220",
+        "Eval. Points": "334",
+        "Point Ratio": "1.52",
+        "type": "Long"
+    },
+    {
+        "Skill-Info": "Rare Skills",
+        "Skill Name": "Sixth Senseシックスセンス",
+        "Description": "Avoid becoming surrounded early-race. (Front Runner)",
+        "Skill Points": "220",
+        "Eval. Points": "334",
+        "Point Ratio": "1.52",
+        "type": "Front Runner"
+    },
+    {
+        "Skill-Info": "Rare Skills",
+        "Skill Name": "Restlessじゃじゃウマ娘",
+        "Description": "Reduce fatigue on an uphill. (Front Runner)",
+        "Skill Points": "360",
+        "Eval. Points": "508",
+        "Point Ratio": "1.41",
+        "type": "Front Runner"
+    },
+    {
+        "Skill-Info": "Rare Skills",
+        "Skill Name": "Reignition再燃焼",
+        "Description": "Increase acceleration when not in the lead mid-race. (Front Runner)",
+        "Skill Points": "360",
+        "Eval. Points": "508",
+        "Point Ratio": "1.41",
+        "type": "Front Runner"
+    },
+    {
+        "Skill-Info": "Rare Skills",
+        "Skill Name": "Technician技巧派",
+        "Description": "Moderately increase ability to navigate smoothly. (Pace Chaser)",
+        "Skill Points": "240",
+        "Eval. Points": "334",
+        "Point Ratio": "1.39",
+        "type": "Pace Chaser"
+    },
+    {
+        "Skill-Info": "Rare Skills",
+        "Skill Name": "Determined Descent決意の直滑降",
+        "Description": "Moderately improve running on a downhill. (Pace Chaser)",
+        "Skill Points": "240",
+        "Eval. Points": "334",
+        "Point Ratio": "1.39",
+        "type": "Pace Chaser"
+    },
+    {
+        "Skill-Info": "Rare Skills",
+        "Skill Name": "Gourmand食いしん坊",
+        "Description": "Recover endurance mid-race. (Pace Chaser)",
+        "Skill Points": "360",
+        "Eval. Points": "508",
+        "Point Ratio": "1.41",
+        "type": "Pace Chaser"
+    },
+    {
+        "Skill-Info": "Rare Skills",
+        "Skill Name": "Shatterproofくじけぬ精神",
+        "Description": "Moderately increase acceleration when positioned toward the back mid-race. (Pace Chaser)",
+        "Skill Points": "240",
+        "Eval. Points": "334",
+        "Point Ratio": "1.39",
+        "type": "Pace Chaser"
+    },
+    {
+        "Skill-Info": "Rare Skills",
+        "Skill Name": "Dazzling Disorientation幻惑のかく乱",
+        "Description": "Moderately narrow the field of view for runners behind when positioned toward the front late-race. (Pace Chaser)",
+        "Skill Points": "220",
+        "Eval. Points": "334",
+        "Point Ratio": "1.52",
+        "type": "Pace Chaser"
+    },
+    {
+        "Skill-Info": "Rare Skills",
+        "Skill Name": "Hard Worker努力家",
+        "Description": "Moderately increase acceleration for a medium duration when trying to pass another runner. (Late Surger)",
+        "Skill Points": "240",
+        "Eval. Points": "334",
+        "Point Ratio": "1.39",
+        "type": "Late Surger"
+    },
+    {
+        "Skill-Info": "Rare Skills",
+        "Skill Name": "15,000,000 CC百万バリキ",
+        "Description": "Increase velocity on an uphill. (Late Surger)",
+        "Skill Points": "240",
+        "Eval. Points": "334",
+        "Point Ratio": "1.39",
+        "type": "Late Surger"
+    },
+    {
+        "Skill-Info": "Rare Skills",
+        "Skill Name": "Relaxリラックス",
+        "Description": "Recover endurance late-race. (Late Surger)",
+        "Skill Points": "360",
+        "Eval. Points": "508",
+        "Point Ratio": "1.41",
+        "type": "Late Surger"
+    },
+    {
+        "Skill-Info": "Rare Skills",
+        "Skill Name": "The Bigger Picture大局観",
+        "Description": "Widen field of view with heightened observation mid-race. (Late Surger)",
+        "Skill Points": "240",
+        "Eval. Points": "334",
+        "Point Ratio": "1.39",
+        "type": "Late Surger"
+    },
+    {
+        "Skill-Info": "Rare Skills",
+        "Skill Name": "All-Seeing Eyes八方にらみ",
+        "Description": "Startle other runners late-race. (Late Surger)",
+        "Skill Points": "360",
+        "Eval. Points": "508",
+        "Point Ratio": "1.41",
+        "type": "Late Surger"
+    },
+    {
+        "Skill-Info": "Rare Skills",
+        "Skill Name": "The Coast Is Clear!視界良好！異常なし！",
+        "Description": "Moderately widen field of view with situational awareness when moving sideways. (End Closer)",
+        "Skill Points": "220",
+        "Eval. Points": "334",
+        "Point Ratio": "1.52",
+        "type": "End Closer"
+    },
+    {
+        "Skill-Info": "Rare Skills",
+        "Skill Name": "Go-Home Specialist下校後のスペシャリスト",
+        "Description": "Reduce fatigue on a downhill. (End Closer)",
+        "Skill Points": "340",
+        "Eval. Points": "508",
+        "Point Ratio": "1.49",
+        "type": "End Closer"
+    },
+    {
+        "Skill-Info": "Rare Skills",
+        "Skill Name": "Serenity冷静沈着",
+        "Description": "Regain composure by calming down when the way ahead is jammed. (End Closer)",
+        "Skill Points": "360",
+        "Eval. Points": "508",
+        "Point Ratio": "1.41",
+        "type": "End Closer"
+    },
+    {
+        "Skill-Info": "Rare Skills",
+        "Skill Name": "Crusader天命士",
+        "Description": "Widen field of view when positioned toward the back late-race. (End Closer)",
+        "Skill Points": "220",
+        "Eval. Points": "334",
+        "Point Ratio": "1.52",
+        "type": "End Closer"
+    },
+    {
+        "Skill-Info": "Rare Skills",
+        "Skill Name": "Petrifying Gaze熱いまなざし",
+        "Description": "Unnerve runners in focus late-race. (End Closer)",
+        "Skill Points": "360",
+        "Eval. Points": "508",
+        "Point Ratio": "1.41",
+        "type": "End Closer"
+    },
+    {
+        "Skill-Info": "Rare Skills",
+        "Skill Name": "Super Lucky Sevenスーパーラッキーセブン",
+        "Description": "Good things may happen when in bracket 7.",
+        "Skill Points": "220",
+        "Eval. Points": "334",
+        "Point Ratio": "1.52"
+    },
+    {
+        "Skill-Info": "Rare Skills",
+        "Skill Name": "Superstanウママニア",
+        "Description": "Increase velocity when close to many runners.",
+        "Skill Points": "320",
+        "Eval. Points": "508",
+        "Point Ratio": "1.59"
+    },
+    {
+        "Skill-Info": "Rare Skills",
+        "Skill Name": "Trending in the Charts!チャート急上昇！",
+        "Description": "Increase velocity when engaged in a challenge mid-race. (Dirt)",
+        "Skill Points": "360",
+        "Eval. Points": "508",
+        "Point Ratio": "1.41",
+        "type": "Dirt"
+    },
+    {
+        "Skill-Info": "Rare Skills",
+        "Skill Name": "Lead the Charge!狙うは最前列！",
+        "Description": "Prepare to aim for the front late-race. (Dirt)",
+        "Skill Points": "280",
+        "Eval. Points": "394",
+        "Point Ratio": "1.41",
+        "type": "Dirt"
+    },
+    {
+        "Skill-Info": "Rare Skills",
+        "Skill Name": "Lie in Wait潜伏態勢",
+        "Description": "Recover endurance when positioned toward the back upon approaching mid-race. (Late Surger)",
+        "Skill Points": "360",
+        "Eval. Points": "508",
+        "Point Ratio": "1.41",
+        "type": "Late Surger"
+    },
+    {
+        "Skill-Info": "Rare Skills",
+        "Skill Name": "Come What May決死の覚悟",
+        "Description": "Increase velocity when well-positioned on a straight in the last spurt. (Medium)",
+        "Skill Points": "320",
+        "Eval. Points": "508",
+        "Point Ratio": "1.59",
+        "type": "Medium"
+    },
+    {
+        "Skill-Info": "Rare Skills",
+        "Skill Name": "Burning Spirit SPDアオハル燃焼・速",
+        "Description": "Burn bright with team spirit, increasing velocity in proportion to the total Speed of racing team members mid-race.",
+        "Skill Points": "400",
+        "Eval. Points": "633",
+        "Point Ratio": "1.58"
+    },
+    {
+        "Skill-Info": "Rare Skills",
+        "Skill Name": "Burning Spirit STAアオハル燃焼・体",
+        "Description": "Burn bright with team spirit, recovering endurance in proportion to the total Stamina of racing team members mid-race.",
+        "Skill Points": "400",
+        "Eval. Points": "633",
+        "Point Ratio": "1.58"
+    },
+    {
+        "Skill-Info": "Rare Skills",
+        "Skill Name": "Burning Spirit PWRアオハル燃焼・力",
+        "Description": "Burn bright with team spirit, increasing acceleration in proportion to the total Power of racing team members late-race.",
+        "Skill Points": "400",
+        "Eval. Points": "633",
+        "Point Ratio": "1.58"
+    },
+    {
+        "Skill-Info": "Rare Skills",
+        "Skill Name": "Burning Spirit GUTSアオハル燃焼・根",
+        "Description": "Burn bright with team spirit, increasing vigor in proportion to the total Guts of racing team members late-race.",
+        "Skill Points": "400",
+        "Eval. Points": "633",
+        "Point Ratio": "1.58"
+    },
+    {
+        "Skill-Info": "Rare Skills",
+        "Skill Name": "Burning Spirit WITアオハル燃焼・賢",
+        "Description": "Burn bright with team spirit, increasing strategic navigation for a medium duration in proportion to the total Wit of racing team members early-race.",
+        "Skill Points": "400",
+        "Eval. Points": "633",
+        "Point Ratio": "1.58"
+    },
+    {
+        "Skill-Info": "Rare Skills",
+        "Skill Name": "Unchanging変わらぬままで",
+        "Description": "Greatly increase performance with the same ambition of days past.",
+        "Skill Points": "0",
+        "Eval. Points": "0",
+        "Point Ratio": "0.00"
+    },
+    {
+        "Skill-Info": "Negative Skills",
+        "Skill Name": "Right-Handed ×右回り×",
+        "Description": "Moderately decrease performance on right-handed tracks.",
+        "Skill Points": "380",
+        "Eval. Points": "-129",
+        "Point Ratio": "-0.34"
+    },
+    {
+        "Skill-Info": "Negative Skills",
+        "Skill Name": "Left-Handed ×左回り×",
+        "Description": "Moderately decrease performance on left-handed tracks.",
+        "Skill Points": "380",
+        "Eval. Points": "-129",
+        "Point Ratio": "-0.34"
+    },
+    {
+        "Skill-Info": "Negative Skills",
+        "Skill Name": "Tokyo Racecourse ×東京レース場×",
+        "Description": "Moderately decrease performance at Tokyo Racecourse.",
+        "Skill Points": "380",
+        "Eval. Points": "-129",
+        "Point Ratio": "-0.34"
+    },
+    {
+        "Skill-Info": "Negative Skills",
+        "Skill Name": "Nakayama Racecourse ×中山レース場×",
+        "Description": "Moderately decrease performance at Nakayama Racecourse.",
+        "Skill Points": "250",
+        "Eval. Points": "-129",
+        "Point Ratio": "-0.52"
+    },
+    {
+        "Skill-Info": "Negative Skills",
+        "Skill Name": "Hanshin Racecourse ×阪神レース場×",
+        "Description": "Moderately decrease performance at Hanshin Racecourse.",
+        "Skill Points": "250",
+        "Eval. Points": "-129",
+        "Point Ratio": "-0.52"
+    },
+    {
+        "Skill-Info": "Negative Skills",
+        "Skill Name": "Kyoto Racecourse ×京都レース場×",
+        "Description": "Moderately decrease performance at Kyoto Racecourse.",
+        "Skill Points": "380",
+        "Eval. Points": "-129",
+        "Point Ratio": "-0.34"
+    },
+    {
+        "Skill-Info": "Negative Skills",
+        "Skill Name": "Chukyo Racecourse ×中京レース場×",
+        "Description": "Moderately decrease performance at Chukyo Racecourse.",
+        "Skill Points": "250",
+        "Eval. Points": "-129",
+        "Point Ratio": "-0.52"
+    },
+    {
+        "Skill-Info": "Negative Skills",
+        "Skill Name": "Sapporo Racecourse ×札幌レース場×",
+        "Description": "Moderately decrease performance at Sapporo Racecourse.",
+        "Skill Points": "200",
+        "Eval. Points": "-129",
+        "Point Ratio": "-0.65"
+    },
+    {
+        "Skill-Info": "Negative Skills",
+        "Skill Name": "Hakodate Racecourse ×函館レース場×",
+        "Description": "Moderately decrease performance at Hakodate Racecourse.",
+        "Skill Points": "200",
+        "Eval. Points": "-129",
+        "Point Ratio": "-0.65"
+    },
+    {
+        "Skill-Info": "Negative Skills",
+        "Skill Name": "Fukushima Racecourse ×福島レース場×",
+        "Description": "Moderately decrease performance at Fukushima Racecourse.",
+        "Skill Points": "200",
+        "Eval. Points": "-129",
+        "Point Ratio": "-0.65"
+    },
+    {
+        "Skill-Info": "Negative Skills",
+        "Skill Name": "Niigata Racecourse ×新潟レース場×",
+        "Description": "Moderately decrease performance at Niigata Racecourse.",
+        "Skill Points": "200",
+        "Eval. Points": "-129",
+        "Point Ratio": "-0.65"
+    },
+    {
+        "Skill-Info": "Negative Skills",
+        "Skill Name": "Kokura Racecourse ×小倉レース場×",
+        "Description": "Moderately decrease performance at Kokura Racecourse.",
+        "Skill Points": "200",
+        "Eval. Points": "-129",
+        "Point Ratio": "-0.65"
+    },
+    {
+        "Skill-Info": "Negative Skills",
+        "Skill Name": "Oi Racecourse ×大井レース場×",
+        "Description": "Moderately decrease performance at Oi Racecourse.",
+        "Skill Points": "250",
+        "Eval. Points": "-129",
+        "Point Ratio": "-0.52"
+    },
+    {
+        "Skill-Info": "Negative Skills",
+        "Skill Name": "Standard Distance ×根幹距離×",
+        "Description": "Moderately decrease performance over standard distances (multiples of 400m).",
+        "Skill Points": "250",
+        "Eval. Points": "-129",
+        "Point Ratio": "-0.52",
+        "type": "multiples of 400m"
+    },
+    {
+        "Skill-Info": "Negative Skills",
+        "Skill Name": "Non-Standard Distance ×非根幹距離×",
+        "Description": "Moderately decrease performance over non-standard distances (non-multiples of 400m).",
+        "Skill Points": "250",
+        "Eval. Points": "-129",
+        "Point Ratio": "-0.52",
+        "type": "non-multiples of 400m"
+    },
+    {
+        "Skill-Info": "Negative Skills",
+        "Skill Name": "Firm Conditions ×良バ場×",
+        "Description": "Moderately decrease performance on firm ground.",
+        "Skill Points": "380",
+        "Eval. Points": "-129",
+        "Point Ratio": "-0.34"
+    },
+    {
+        "Skill-Info": "Negative Skills",
+        "Skill Name": "Wet Conditions ×道悪×",
+        "Description": "Moderately decrease performance on good, soft, and heavy ground.",
+        "Skill Points": "380",
+        "Eval. Points": "-129",
+        "Point Ratio": "-0.34"
+    },
+    {
+        "Skill-Info": "Negative Skills",
+        "Skill Name": "Spring Runner ×春ウマ娘×",
+        "Description": "Moderately decrease performance in spring.",
+        "Skill Points": "380",
+        "Eval. Points": "-129",
+        "Point Ratio": "-0.34"
+    },
+    {
+        "Skill-Info": "Negative Skills",
+        "Skill Name": "Summer Runner ×夏ウマ娘×",
+        "Description": "Moderately decrease performance in summer.",
+        "Skill Points": "380",
+        "Eval. Points": "-129",
+        "Point Ratio": "-0.34"
+    },
+    {
+        "Skill-Info": "Negative Skills",
+        "Skill Name": "Fall Runner ×秋ウマ娘×",
+        "Description": "Moderately decrease performance in fall.",
+        "Skill Points": "380",
+        "Eval. Points": "-129",
+        "Point Ratio": "-0.34"
+    },
+    {
+        "Skill-Info": "Negative Skills",
+        "Skill Name": "Winter Runner ×冬ウマ娘×",
+        "Description": "Moderately decrease performance in winter.",
+        "Skill Points": "380",
+        "Eval. Points": "-129",
+        "Point Ratio": "-0.34"
+    },
+    {
+        "Skill-Info": "Negative Skills",
+        "Skill Name": "Rainy Days ×雨の日×",
+        "Description": "Moderately decrease performance in rainy weather.",
+        "Skill Points": "250",
+        "Eval. Points": "-129",
+        "Point Ratio": "-0.52"
+    },
+    {
+        "Skill-Info": "Negative Skills",
+        "Skill Name": "Inner Post Averseness内枠苦手",
+        "Description": "Moderately decrease performance in brackets 1–3.",
+        "Skill Points": "250",
+        "Eval. Points": "-129",
+        "Point Ratio": "-0.52"
+    },
+    {
+        "Skill-Info": "Negative Skills",
+        "Skill Name": "Outer Post Averseness外枠苦手",
+        "Description": "Moderately decrease performance in brackets 6–8.",
+        "Skill Points": "250",
+        "Eval. Points": "-129",
+        "Point Ratio": "-0.52"
+    },
+    {
+        "Skill-Info": "Negative Skills",
+        "Skill Name": "Wallflower引っ込み思案",
+        "Description": "Moderately decrease performance when many other runners are using the same strategy.",
+        "Skill Points": "250",
+        "Eval. Points": "-129",
+        "Point Ratio": "-0.52"
+    },
+    {
+        "Skill-Info": "Negative Skills",
+        "Skill Name": "G1 AversenessGⅠ苦手",
+        "Description": "Moderately decrease performance in G1 or otherwise important races.",
+        "Skill Points": "50",
+        "Eval. Points": "-129",
+        "Point Ratio": "-2.58"
+    },
+    {
+        "Skill-Info": "Negative Skills",
+        "Skill Name": "Paddock Fright小心者",
+        "Description": "Moderately decrease performance when the favorite.",
+        "Skill Points": "50",
+        "Eval. Points": "-129",
+        "Point Ratio": "-2.58"
+    },
+    {
+        "Skill-Info": "Negative Skills",
+        "Skill Name": "Corner Adept ×コーナー巧者×",
+        "Description": "Moderately decrease velocity on a corner with clumsy turning.",
+        "Skill Points": "460",
+        "Eval. Points": "-262",
+        "Point Ratio": "-0.57"
+    },
+    {
+        "Skill-Info": "Negative Skills",
+        "Skill Name": "Corner Acceleration ×コーナー加速×",
+        "Description": "Moderately decrease acceleration on a corner with awkward turning.",
+        "Skill Points": "460",
+        "Eval. Points": "-262",
+        "Point Ratio": "-0.57"
+    },
+    {
+        "Skill-Info": "Negative Skills",
+        "Skill Name": "Corner Recovery ×コーナー回復×",
+        "Description": "Moderately lose endurance on a corner with inefficient turning.",
+        "Skill Points": "440",
+        "Eval. Points": "-262",
+        "Point Ratio": "-0.60"
+    },
+    {
+        "Skill-Info": "Negative Skills",
+        "Skill Name": "Ramp Revulsion坂苦手",
+        "Description": "Moderately increase fatigue on an uphill.",
+        "Skill Points": "100",
+        "Eval. Points": "-262",
+        "Point Ratio": "-2.62"
+    },
+    {
+        "Skill-Info": "Negative Skills",
+        "Skill Name": "Packphobiaバ群嫌い",
+        "Description": "Moderately lose endurance when surrounded.",
+        "Skill Points": "100",
+        "Eval. Points": "-262",
+        "Point Ratio": "-2.62"
+    },
+    {
+        "Skill-Info": "Negative Skills",
+        "Skill Name": "Defeatistあきらめ癖",
+        "Description": "Moderately increase urge to give up when positioned around the very back on the final straight.",
+        "Skill Points": "100",
+        "Eval. Points": "-262",
+        "Point Ratio": "-2.62"
+    },
+    {
+        "Skill-Info": "Negative Skills",
+        "Skill Name": "Reckless手抜き癖",
+        "Description": "Moderately increase carelessness when in the lead with around 200m remaining.",
+        "Skill Points": "100",
+        "Eval. Points": "-262",
+        "Point Ratio": "-2.62"
+    },
+    {
+        "Skill-Info": "Negative Skills",
+        "Skill Name": "Gatekeptゲート難",
+        "Description": "Moderately increase time lost to slow starts.",
+        "Skill Points": "350",
+        "Eval. Points": "-174",
+        "Point Ratio": "-0.50"
+    },
+    {
+        "Skill-Info": "Negative Skills",
+        "Skill Name": "Running Idle空回り",
+        "Description": "Moderately increase fatigue when in the lead by too large of a margin.",
+        "Skill Points": "100",
+        "Eval. Points": "-262",
+        "Point Ratio": "-2.62"
+    },
+    {
+        "Skill-Info": "Unique Skills",
+        "Skill Name": "Give Mummy a Hug ♡ぐるぐるマミートリック♡",
+        "Description": "Increase ability to break out of the pack when well-positioned and close to the runner ahead on the final straight.",
+        "Skill Points": "0",
+        "Eval. Points": "340",
+        "Point Ratio": "340.00"
+    },
+    {
+        "Skill-Info": "Unique Skills",
+        "Skill Name": "A Kiss for Courageグッときて♪Chu",
+        "Description": "Increase velocity enthusiastically when positioned toward the front in the second half of the race after recovering endurance with a skill.",
+        "Skill Points": "0",
+        "Eval. Points": "340",
+        "Point Ratio": "340.00"
+    },
+    {
+        "Skill-Info": "Unique Skills",
+        "Skill Name": "Schwarzes SchwertSchwarzes Schwert",
+        "Description": "Increase velocity in a dash for the lead after running calmly and according to plan up until the final straight.",
+        "Skill Points": "0",
+        "Eval. Points": "340",
+        "Point Ratio": "340.00"
+    },
+    {
+        "Skill-Info": "Unique Skills",
+        "Skill Name": "Superior Healゲインヒール・スペリアー",
+        "Description": "Greatly recover endurance with a gentle light when overtaken toward the back mid-race.",
+        "Skill Points": "0",
+        "Eval. Points": "340",
+        "Point Ratio": "340.00"
+    },
+    {
+        "Skill-Info": "Unique Skills",
+        "Skill Name": "The View from the Lead Is Mine!先頭の景色は譲らない…！",
+        "Description": "Increase velocity by drawing on all remaining strength when in the lead by a fair margin in the second half of the race.",
+        "Skill Points": "0",
+        "Eval. Points": "340",
+        "Point Ratio": "340.00"
+    },
+    {
+        "Skill-Info": "Unique Skills",
+        "Skill Name": "Bountiful Harvest禾スナハチ登ル",
+        "Description": "Increase velocity with a surge of great fortune when pressured by another runner toward the back in the second half of the race.",
+        "Skill Points": "0",
+        "Eval. Points": "340",
+        "Point Ratio": "340.00"
+    },
+    {
+        "Skill-Info": "Unique Skills",
+        "Skill Name": "Lights of Vaudeville煌星のヴォードヴィル",
+        "Description": "Greatly increase velocity with a dazzling display when just breaking out of the pack toward the front on the final straight.",
+        "Skill Points": "0",
+        "Eval. Points": "340",
+        "Point Ratio": "340.00"
+    },
+    {
+        "Skill-Info": "Unique Skills",
+        "Skill Name": "YUMMY☆SPEED!I'M☆FULL☆SPEED!!",
+        "Description": "Kick forward hard with renewed vigor when starting to get tired while well-positioned halfway through the race.",
+        "Skill Points": "0",
+        "Eval. Points": "340",
+        "Point Ratio": "340.00"
+    },
+    {
+        "Skill-Info": "Unique Skills",
+        "Skill Name": "G00 1st. F∞;G00 1st.F∞;",
+        "Description": "Increase velocity when positioned toward the front after making it to the final straight without faltering.",
+        "Skill Points": "0",
+        "Eval. Points": "340",
+        "Point Ratio": "340.00"
+    },
+    {
+        "Skill-Info": "Unique Skills",
+        "Skill Name": "A Princess Must Seize Victory!姫たるもの、勝利をこの手に",
+        "Description": "Increase velocity with pretty princess power when engaged in a challenge on the final straight.",
+        "Skill Points": "0",
+        "Eval. Points": "340",
+        "Point Ratio": "340.00"
+    },
+    {
+        "Skill-Info": "Unique Skills",
+        "Skill Name": "Dazzl'n ♪ Diverわやかわ♪マリンダイヴ",
+        "Description": "Recover endurance by relaxing after activating 2 skills mid-race.",
+        "Skill Points": "0",
+        "Eval. Points": "340",
+        "Point Ratio": "340.00"
+    },
+    {
+        "Skill-Info": "Unique Skills",
+        "Skill Name": "Victoria por plancha ☆プランチャ☆ガナドール",
+        "Description": "Hang onto the advantage when positioned toward the front with energy to spare on the final straight.",
+        "Skill Points": "0",
+        "Eval. Points": "340",
+        "Point Ratio": "340.00"
+    },
+    {
+        "Skill-Info": "Unique Skills",
+        "Skill Name": "Every Rose Has Its FangsDrain for rose",
+        "Description": "Suck endurance from runners ahead when well-positioned and pressured by another runner mid-race.",
+        "Skill Points": "0",
+        "Eval. Points": "340",
+        "Point Ratio": "340.00"
+    },
+    {
+        "Skill-Info": "Unique Skills",
+        "Skill Name": "Genius x Bakushin = Victory優等生×バクシン＝大勝利ッ",
+        "Description": "Increase velocity with BAKUSHIN power when engaged in a challenge toward the front in the second half of the race.",
+        "Skill Points": "0",
+        "Eval. Points": "340",
+        "Point Ratio": "340.00"
+    },
+    {
+        "Skill-Info": "Unique Skills",
+        "Skill Name": "Where There's a Will, There's a Way精神一到何事か成らざらん",
+        "Description": "Increase velocity with a strong turn of foot when passing another runner toward the back on the final straight.",
+        "Skill Points": "0",
+        "Eval. Points": "340",
+        "Point Ratio": "340.00"
+    },
+    {
+        "Skill-Info": "Unique Skills",
+        "Skill Name": "U=ma2U=ma2",
+        "Description": "Recover endurance and moderately increase velocity for a moderate duration when sitting off the pace on a corner in the second half of the race.",
+        "Skill Points": "0",
+        "Eval. Points": "340",
+        "Point Ratio": "340.00"
+    },
+    {
+        "Skill-Info": "Unique Skills",
+        "Skill Name": "Flowery☆Maneuverフラワリー☆マニューバ",
+        "Description": "Increase velocity when passing another runner toward the front on the final corner. If passing toward the back, increase acceleration instead.",
+        "Skill Points": "0",
+        "Eval. Points": "340",
+        "Point Ratio": "340.00"
+    },
+    {
+        "Skill-Info": "Unique Skills",
+        "Skill Name": "KEEP IT REAL.KEEP IT REAL.",
+        "Description": "Moderately increase acceleration steadily with a wink when starting to make a move from midpack in the second half of the race.",
+        "Skill Points": "0",
+        "Eval. Points": "340",
+        "Point Ratio": "340.00"
+    },
+    {
+        "Skill-Info": "Unique Skills",
+        "Skill Name": "∴win Q.E.D.∴win Q.E.D.",
+        "Description": "Increase velocity by deriving the winning equation when passing another runner toward the front on the final corner or later.",
+        "Skill Points": "0",
+        "Eval. Points": "340",
+        "Point Ratio": "340.00"
+    },
+    {
+        "Skill-Info": "Unique Skills",
+        "Skill Name": "This Dance Is for Vittoria!ヴィットーリアに捧ぐ舞踏",
+        "Description": "Increase velocity with royal brilliance when positioned toward the front and close to the runner ahead or behind on the final corner or later.",
+        "Skill Points": "0",
+        "Eval. Points": "340",
+        "Point Ratio": "340.00"
+    },
+    {
+        "Skill-Info": "Unique Skills",
+        "Skill Name": "Let's Pump Some Iron!レッツ・アナボリック！",
+        "Description": "Increase acceleration in an attempt to move up on a corner late-race.",
+        "Skill Points": "0",
+        "Eval. Points": "340",
+        "Point Ratio": "340.00"
+    },
+    {
+        "Skill-Info": "Unique Skills",
+        "Skill Name": "Flashy☆Landingひらめき☆ランディング",
+        "Description": "Increase ability to break out of the pack on the straight after engaging in a challenge toward the front on the final corner or later.",
+        "Skill Points": "0",
+        "Eval. Points": "340",
+        "Point Ratio": "340.00"
+    },
+    {
+        "Skill-Info": "Unique Skills",
+        "Skill Name": "Legacy of the Strong最強の名を懸けて",
+        "Description": "Increase velocity continuously when pressured by another runner and running out of energy toward the front on the final corner or later.",
+        "Skill Points": "0",
+        "Eval. Points": "340",
+        "Point Ratio": "340.00"
+    },
+    {
+        "Skill-Info": "Unique Skills",
+        "Skill Name": "SPARKLY☆STARDOMキラキラ☆STARDOM",
+        "Description": "Become empowered to keep the spotlight when positioned toward the front and close to the runner behind on a straight mid-race.",
+        "Skill Points": "0",
+        "Eval. Points": "340",
+        "Point Ratio": "340.00"
+    },
+    {
+        "Skill-Info": "Unique Skills",
+        "Skill Name": "Resplendent Red Aceブリリアント・レッドエース",
+        "Description": "Swell with the determination to be number one when positioned toward the front in the second half of the race.",
+        "Skill Points": "0",
+        "Eval. Points": "340",
+        "Point Ratio": "340.00"
+    },
+    {
+        "Skill-Info": "Unique Skills",
+        "Skill Name": "Blazing Prideブレイズ・オブ・プライド",
+        "Description": "Increase velocity with the stride of an empress when passing another runner from midpack or further back on the final corner.",
+        "Skill Points": "0",
+        "Eval. Points": "340",
+        "Point Ratio": "340.00"
+    },
+    {
+        "Skill-Info": "Unique Skills",
+        "Skill Name": "I Never Goof Up!I Never Goof Up!",
+        "Description": "Aim for the front with unwavering determination when passing another runner from midpack or further back on a corner late-race.",
+        "Skill Points": "0",
+        "Eval. Points": "340",
+        "Point Ratio": "340.00"
+    },
+    {
+        "Skill-Info": "Unique Skills",
+        "Skill Name": "Cut and Drive!カッティング×DRIVE！",
+        "Description": "Become stronger at challenging rivals and increase velocity when positioned toward the front with 200m or less remaining.",
+        "Skill Points": "0",
+        "Eval. Points": "340",
+        "Point Ratio": "340.00"
+    },
+    {
+        "Skill-Info": "Unique Skills",
+        "Skill Name": "I See Victory in My Future!来ます来てます来させます！",
+        "Description": "Clear a path forward with the power of divination when the way ahead is jammed late-race.",
+        "Skill Points": "0",
+        "Eval. Points": "340",
+        "Point Ratio": "340.00"
+    },
+    {
+        "Skill-Info": "Unique Skills",
+        "Skill Name": "NemesisNemesis",
+        "Description": "Increase velocity with smoldering ambition when moving up from midpack on the final corner or later.",
+        "Skill Points": "0",
+        "Eval. Points": "340",
+        "Point Ratio": "340.00"
+    },
+    {
+        "Skill-Info": "Unique Skills",
+        "Skill Name": "Anchors Aweigh!不沈艦、抜錨ォッ！",
+        "Description": "Moderately increase velocity steadily with a long spurt starting halfway through the race.",
+        "Skill Points": "0",
+        "Eval. Points": "340",
+        "Point Ratio": "340.00"
+    },
+    {
+        "Skill-Info": "Unique Skills",
+        "Skill Name": "Eternal Moments薫風、永遠なる瞬間を",
+        "Description": "Increase velocity when starting to make a move from a position toward the front mid-race.",
+        "Skill Points": "0",
+        "Eval. Points": "340",
+        "Point Ratio": "340.00"
+    },
+    {
+        "Skill-Info": "Unique Skills",
+        "Skill Name": "Condor's Furyコンドル猛撃波",
+        "Description": "Increase acceleration with blazing passion when aiming for the front from midpack on the final corner.",
+        "Skill Points": "0",
+        "Eval. Points": "340",
+        "Point Ratio": "340.00"
+    },
+    {
+        "Skill-Info": "Unique Skills",
+        "Skill Name": "Certain Victory絶対は、ボクだ",
+        "Description": "Greatly increase velocity with an indomitable fighting spirit on the final straight after being on the heels of another runner toward the front on the final corner or later.",
+        "Skill Points": "0",
+        "Eval. Points": "340",
+        "Point Ratio": "340.00"
+    },
+    {
+        "Skill-Info": "Unique Skills",
+        "Skill Name": "Prideful KingPride of KING",
+        "Description": "Greatly increase velocity in a true display of skill with 200m remaining after racing calmly.",
+        "Skill Points": "0",
+        "Eval. Points": "340",
+        "Point Ratio": "340.00"
+    },
+    {
+        "Skill-Info": "Unique Skills",
+        "Skill Name": "Angling and Schemingアングリング×スキーミング",
+        "Description": "Increase acceleration at an opportune moment when in the lead on a corner late-race.",
+        "Skill Points": "0",
+        "Eval. Points": "340",
+        "Point Ratio": "340.00"
+    },
+    {
+        "Skill-Info": "Unique Skills",
+        "Skill Name": "Warning Shot!波乱注意砲！",
+        "Description": "Slightly increase velocity with a long spurt starting halfway through the race.",
+        "Skill Points": "0",
+        "Eval. Points": "240",
+        "Point Ratio": "240.00"
+    },
+    {
+        "Skill-Info": "Unique Skills",
+        "Skill Name": "Shooting for Victory!ヴィクトリーショット！",
+        "Description": "Increase acceleration with a pow, a wow, and a bang when well-positioned upon approaching the final straight.",
+        "Skill Points": "0",
+        "Eval. Points": "340",
+        "Point Ratio": "340.00"
+    },
+    {
+        "Skill-Info": "Unique Skills",
+        "Skill Name": "Shooting Starシューティングスター",
+        "Description": "Ride the momentum to increase velocity and very slightly increase acceleration after passing another runner toward the front late-race.",
+        "Skill Points": "0",
+        "Eval. Points": "340",
+        "Point Ratio": "340.00"
+    },
+    {
+        "Skill-Info": "Unique Skills",
+        "Skill Name": "1st Place Kiss☆勝利のキッス☆",
+        "Description": "Slightly increase ability to break out of the pack on the straight after engaging in a challenge toward the front on the final corner or later.",
+        "Skill Points": "0",
+        "Eval. Points": "240",
+        "Point Ratio": "240.00"
+    },
+    {
+        "Skill-Info": "Unique Skills",
+        "Skill Name": "I Can Win Sometimes, Right?アタシもたまには、ね？",
+        "Description": "Moderately increase velocity with an arousal of fighting spirit when positioned 3rd and about to lose late-race.",
+        "Skill Points": "0",
+        "Eval. Points": "240",
+        "Point Ratio": "240.00"
+    },
+    {
+        "Skill-Info": "Unique Skills",
+        "Skill Name": "Class Rep + Speed = Bakushin学級委員長+速さ＝バクシン",
+        "Description": "Moderately increase velocity with BAKUSHIN power when engaged in a challenge toward the front in the second half of the race.",
+        "Skill Points": "0",
+        "Eval. Points": "240",
+        "Point Ratio": "240.00"
+    },
+    {
+        "Skill-Info": "Unique Skills",
+        "Skill Name": "Luck Be with Me!来てください来てください！",
+        "Description": "Moderately clear a path forward with the power of divination when the way ahead is jammed late-race.",
+        "Skill Points": "0",
+        "Eval. Points": "240",
+        "Point Ratio": "240.00"
+    },
+    {
+        "Skill-Info": "Unique Skills",
+        "Skill Name": "XcelerationアクセルX",
+        "Description": "Become stronger at challenging rivals and moderately increase velocity when positioned toward the front with 200m or less remaining.",
+        "Skill Points": "0",
+        "Eval. Points": "240",
+        "Point Ratio": "240.00"
+    },
+    {
+        "Skill-Info": "Unique Skills",
+        "Skill Name": "Super-Duper Stokedワクワクよーいドン",
+        "Description": "Moderately recover endurance with a glance at nearby runners when positioned toward the back on the final corner.",
+        "Skill Points": "0",
+        "Eval. Points": "240",
+        "Point Ratio": "240.00"
+    },
+    {
+        "Skill-Info": "Unique Skills",
+        "Skill Name": "Sky-High Teio Step究極テイオーステップ",
+        "Description": "Greatly increase velocity with flashy footwork when closing the gap to runners ahead on the final straight.",
+        "Skill Points": "0",
+        "Eval. Points": "340",
+        "Point Ratio": "340.00"
+    },
+    {
+        "Skill-Info": "Unique Skills",
+        "Skill Name": "You and Me! One-on-One!タイマン！デッドヒート！",
+        "Description": "Increase velocity on the final straight after passing another runner on the outside toward the back on the final corner or later.",
+        "Skill Points": "0",
+        "Eval. Points": "340",
+        "Point Ratio": "340.00"
+    },
+    {
+        "Skill-Info": "Unique Skills",
+        "Skill Name": "Clear Heartクリアハート",
+        "Description": "Recover endurance when well-positioned mid-race.",
+        "Skill Points": "0",
+        "Eval. Points": "240",
+        "Point Ratio": "240.00"
+    },
+    {
+        "Skill-Info": "Unique Skills",
+        "Skill Name": "Pure Heartピュリティオブハート",
+        "Description": "Greatly recover endurance when well-positioned mid-race.",
+        "Skill Points": "0",
+        "Eval. Points": "340",
+        "Point Ratio": "340.00"
+    },
+    {
+        "Skill-Info": "Unique Skills",
+        "Skill Name": "Our Ticket to Win!勝利のチケットを、君にッ！",
+        "Description": "Increase velocity with winning ambition when positioned toward the front on the final straight after engaging in a challenge on the final corner or later.",
+        "Skill Points": "0",
+        "Eval. Points": "340",
+        "Point Ratio": "340.00"
+    },
+    {
+        "Skill-Info": "Unique Skills",
+        "Skill Name": "V Is for Victory!全力Vサインッ！",
+        "Description": "Moderately increase velocity with winning ambition when positioned toward the front on the final straight after engaging in a challenge on the final corner or later.",
+        "Skill Points": "0",
+        "Eval. Points": "240",
+        "Point Ratio": "240.00"
+    },
+    {
+        "Skill-Info": "Unique Skills",
+        "Skill Name": "#LookatCurren#LookatCurren",
+        "Description": "Gain momentum and begin to advance when passing another runner while well-positioned around halfway through the race.",
+        "Skill Points": "0",
+        "Eval. Points": "340",
+        "Point Ratio": "340.00"
+    },
+    {
+        "Skill-Info": "Unique Skills",
+        "Skill Name": "Just a Little Farther!きっとその先へ…！",
+        "Description": "Increase velocity with flaring fighting spirit when positioned 3rd and about to lose late-race.",
+        "Skill Points": "0",
+        "Eval. Points": "340",
+        "Point Ratio": "340.00"
+    },
+    {
+        "Skill-Info": "Unique Skills",
+        "Skill Name": "Super-Duper Climaxワクワククライマックス",
+        "Description": "Recover endurance with a glance at nearby runners when positioned toward the back on the final corner.",
+        "Skill Points": "0",
+        "Eval. Points": "340",
+        "Point Ratio": "340.00"
+    },
+    {
+        "Skill-Info": "Unique Skills",
+        "Skill Name": "Empress's Prideエンプレス・プライド",
+        "Description": "Moderately increase velocity with the stride of an empress when passing another runner from midpack or further back on the final corner.",
+        "Skill Points": "0",
+        "Eval. Points": "240",
+        "Point Ratio": "240.00"
+    },
+    {
+        "Skill-Info": "Unique Skills",
+        "Skill Name": "Feel the Burn!燃えろ筋肉！",
+        "Description": "Moderately increase acceleration in an attempt to move up on a corner late-race.",
+        "Skill Points": "0",
+        "Eval. Points": "240",
+        "Point Ratio": "240.00"
+    },
+    {
+        "Skill-Info": "Unique Skills",
+        "Skill Name": "Shadow BreakShadow Break",
+        "Description": "Increase velocity with beastly strength when passing another runner on the outside on the final corner or later. If the skill user engaged in a challenge mid-race, greatly increase velocity instead.",
+        "Skill Points": "0",
+        "Eval. Points": "340",
+        "Point Ratio": "340.00"
+    },
+    {
+        "Skill-Info": "Unique Skills",
+        "Skill Name": "Call Me KingCall me KING",
+        "Description": "Increase velocity in a true display of skill with 200m remaining after racing calmly.",
+        "Skill Points": "0",
+        "Eval. Points": "240",
+        "Point Ratio": "240.00"
+    },
+    {
+        "Skill-Info": "Unique Skills",
+        "Skill Name": "Focused Mind精神一到",
+        "Description": "Moderately increase velocity with a strong turn of foot when passing another runner toward the back on the final straight.",
+        "Skill Points": "0",
+        "Eval. Points": "240",
+        "Point Ratio": "240.00"
+    },
+    {
+        "Skill-Info": "Unique Skills",
+        "Skill Name": "Red Shift/LP1211-M紅焔ギア/LP1211-M",
+        "Description": "Increase acceleration by shifting gears when positioned toward the front on the final corner or later.",
+        "Skill Points": "0",
+        "Eval. Points": "340",
+        "Point Ratio": "340.00"
+    },
+    {
+        "Skill-Info": "Unique Skills",
+        "Skill Name": "Red Aceレッドエース",
+        "Description": "Slightly swell with the determination to be number one when positioned toward the front in the second half of the race.",
+        "Skill Points": "0",
+        "Eval. Points": "240",
+        "Point Ratio": "240.00"
+    },
+    {
+        "Skill-Info": "Unique Skills",
+        "Skill Name": "Behold Thine Emperor's Divine Might汝、皇帝の神威を見よ",
+        "Description": "Greatly increase velocity on the final straight after passing another runner 3 times late-race.",
+        "Skill Points": "0",
+        "Eval. Points": "340",
+        "Point Ratio": "340.00"
+    },
+    {
+        "Skill-Info": "Unique Skills",
+        "Skill Name": "OMG! (ﾟ∀ﾟ)  The Final Sprint! ☆尊み☆ﾗｽﾄｽﾊﾟ—(ﾟ∀ﾟ)—ﾄ!",
+        "Description": "Increase velocity and navigation with the pure euphoria of being within breathing distance of precious waifus after passing another runner 2 times late-race.",
+        "Skill Points": "0",
+        "Eval. Points": "340",
+        "Point Ratio": "340.00"
+    },
+    {
+        "Skill-Info": "Unique Skills",
+        "Skill Name": "Triumphant Pulse勝利の鼓動",
+        "Description": "Greatly increase ability to break out of the pack by opening up a path when positioned toward the front with 200m remaining.",
+        "Skill Points": "0",
+        "Eval. Points": "340",
+        "Point Ratio": "340.00"
+    },
+    {
+        "Skill-Info": "Unique Skills",
+        "Skill Name": "Introduction to Physiologyintroduction：My body",
+        "Description": "Moderately recover endurance and slightly increase velocity for a moderate duration when sitting off the pace on a corner in the second half of the race.",
+        "Skill Points": "0",
+        "Eval. Points": "240",
+        "Point Ratio": "240.00"
+    },
+    {
+        "Skill-Info": "Unique Skills",
+        "Skill Name": "Corazón ☆ Ardiente熱血☆アミーゴ",
+        "Description": "Slightly hang on to the advantage when positioned toward the front with energy to spare on the final straight.",
+        "Skill Points": "0",
+        "Eval. Points": "240",
+        "Point Ratio": "240.00"
+    },
+    {
+        "Skill-Info": "Unique Skills",
+        "Skill Name": "The Duty of Dignity Calls貴顕の使命を果たすべく",
+        "Description": "Increase velocity with the determination to not be overtaken when positioned toward the front on the final corner.",
+        "Skill Points": "0",
+        "Eval. Points": "340",
+        "Point Ratio": "340.00"
+    },
+    {
+        "Skill-Info": "Unique Skills",
+        "Skill Name": "Blue Rose Closerブルーローズチェイサー",
+        "Description": "Increase velocity with strong willpower on the final straight after passing another runner in the front part of the pack on the final corner or later.",
+        "Skill Points": "0",
+        "Eval. Points": "340",
+        "Point Ratio": "340.00"
+    },
+    {
+        "Skill-Info": "Inherited",
+        "Skill Name": "Shooting Starシューティングスター",
+        "Description": "Slightly increase velocity and very minimally increase acceleration after passing another runner toward the front late-race.",
+        "Skill Points": "200",
+        "Eval. Points": "180",
+        "Point Ratio": "0.90"
+    },
+    {
+        "Skill-Info": "Inherited",
+        "Skill Name": "The View from the Lead Is Mine!先頭の景色は譲らない…！",
+        "Description": "Slightly increase velocity when in the lead by a fair margin in the second half of the race.",
+        "Skill Points": "200",
+        "Eval. Points": "180",
+        "Point Ratio": "0.90"
+    },
+    {
+        "Skill-Info": "Inherited",
+        "Skill Name": "Sky-High Teio Step究極テイオーステップ",
+        "Description": "Moderately increase velocity when closing the gap to runners ahead on the final straight.",
+        "Skill Points": "200",
+        "Eval. Points": "180",
+        "Point Ratio": "0.90"
+    },
+    {
+        "Skill-Info": "Inherited",
+        "Skill Name": "Red Shift/LP1211-M紅焔ギア/LP1211-M",
+        "Description": "Slightly increase acceleration when positioned toward the front on the final corner or later.",
+        "Skill Points": "200",
+        "Eval. Points": "180",
+        "Point Ratio": "0.90"
+    },
+    {
+        "Skill-Info": "Inherited",
+        "Skill Name": "Lights of Vaudeville煌星のヴォードヴィル",
+        "Description": "Moderately increase velocity when just breaking out of the pack toward the front on the final straight.",
+        "Skill Points": "200",
+        "Eval. Points": "180",
+        "Point Ratio": "0.90"
+    },
+    {
+        "Skill-Info": "Inherited",
+        "Skill Name": "Triumphant Pulse勝利の鼓動",
+        "Description": "Moderately increase ability to break out of the pack when positioned toward the front with 200m remaining.",
+        "Skill Points": "200",
+        "Eval. Points": "180",
+        "Point Ratio": "0.90"
+    },
+    {
+        "Skill-Info": "Inherited",
+        "Skill Name": "Anchors Aweigh!不沈艦、抜錨ォッ！",
+        "Description": "Very slightly increase velocity steadily with a long spurt starting halfway through the race.",
+        "Skill Points": "200",
+        "Eval. Points": "180",
+        "Point Ratio": "0.90"
+    },
+    {
+        "Skill-Info": "Inherited",
+        "Skill Name": "Cut and Drive!カッティング×DRIVE！",
+        "Description": "Slightly increase velocity when positioned toward the front with 200m or less remaining.",
+        "Skill Points": "200",
+        "Eval. Points": "180",
+        "Point Ratio": "0.90"
+    },
+    {
+        "Skill-Info": "Inherited",
+        "Skill Name": "Resplendent Red Aceブリリアント・レッドエース",
+        "Description": "Very slightly swell with the determination to be number one when positioned toward the front in the second half of the race.",
+        "Skill Points": "200",
+        "Eval. Points": "180",
+        "Point Ratio": "0.90"
+    },
+    {
+        "Skill-Info": "Inherited",
+        "Skill Name": "Shooting for Victory!ヴィクトリーショット！",
+        "Description": "Slightly increase acceleration when well-positioned upon approaching the final straight.",
+        "Skill Points": "200",
+        "Eval. Points": "180",
+        "Point Ratio": "0.90"
+    },
+    {
+        "Skill-Info": "Inherited",
+        "Skill Name": "Where There's a Will, There's a Way精神一到何事か成らざらん",
+        "Description": "Slightly increase velocity when passing another runner toward the back on the final straight.",
+        "Skill Points": "200",
+        "Eval. Points": "180",
+        "Point Ratio": "0.90"
+    },
+    {
+        "Skill-Info": "Inherited",
+        "Skill Name": "You and Me! One-on-One!タイマン！デッドヒート！",
+        "Description": "Slightly increase velocity on the final straight after passing another runner on the outside toward the back on the final corner or later.",
+        "Skill Points": "200",
+        "Eval. Points": "180",
+        "Point Ratio": "0.90"
+    },
+    {
+        "Skill-Info": "Inherited",
+        "Skill Name": "The Duty of Dignity Calls貴顕の使命を果たすべく",
+        "Description": "Slightly increase velocity when positioned toward the front on the final corner.",
+        "Skill Points": "200",
+        "Eval. Points": "180",
+        "Point Ratio": "0.90"
+    },
+    {
+        "Skill-Info": "Inherited",
+        "Skill Name": "Victoria por plancha ☆プランチャ☆ガナドール",
+        "Description": "Very slightly hang on to the advantage when positioned toward the front with energy to spare on the final straight.",
+        "Skill Points": "200",
+        "Eval. Points": "180",
+        "Point Ratio": "0.90"
+    },
+    {
+        "Skill-Info": "Inherited",
+        "Skill Name": "This Dance Is for Vittoria!ヴィットーリアに捧ぐ舞踏",
+        "Description": "Slightly increase velocity when positioned toward the front and close to the runner ahead or behind on the final corner or later.",
+        "Skill Points": "200",
+        "Eval. Points": "180",
+        "Point Ratio": "0.90"
+    },
+    {
+        "Skill-Info": "Inherited",
+        "Skill Name": "Shadow BreakShadow Break",
+        "Description": "Slightly increase velocity when passing another runner on the outside on the final corner or later. If the skill user engaged in a challenge mid-race, moderately increase velocity instead.",
+        "Skill Points": "200",
+        "Eval. Points": "180",
+        "Point Ratio": "0.90"
+    },
+    {
+        "Skill-Info": "Inherited",
+        "Skill Name": "Behold Thine Emperor's Divine Might汝、皇帝の神威を見よ",
+        "Description": "Moderately increase velocity on the final straight after passing another runner 3 times late-race.",
+        "Skill Points": "200",
+        "Eval. Points": "180",
+        "Point Ratio": "0.90"
+    },
+    {
+        "Skill-Info": "Inherited",
+        "Skill Name": "Blazing Prideブレイズ・オブ・プライド",
+        "Description": "Slightly increase velocity when passing another runner from midpack or further back on the final corner.",
+        "Skill Points": "200",
+        "Eval. Points": "180",
+        "Point Ratio": "0.90"
+    },
+    {
+        "Skill-Info": "Inherited",
+        "Skill Name": "OMG! (ﾟ∀ﾟ)  The Final Sprint! ☆尊み☆ﾗｽﾄｽﾊﾟ—(ﾟ∀ﾟ)—ﾄ!",
+        "Description": "Slightly increase velocity and navigation after passing another runner 2 times late-race.",
+        "Skill Points": "200",
+        "Eval. Points": "180",
+        "Point Ratio": "0.90"
+    },
+    {
+        "Skill-Info": "Inherited",
+        "Skill Name": "Angling and Schemingアングリング×スキーミング",
+        "Description": "Slightly increase acceleration when in the lead on a corner late-race.",
+        "Skill Points": "200",
+        "Eval. Points": "180",
+        "Point Ratio": "0.90"
+    },
+    {
+        "Skill-Info": "Inherited",
+        "Skill Name": "∴win Q.E.D.∴win Q.E.D.",
+        "Description": "Slightly increase velocity when passing another runner toward the front on the final corner or later.",
+        "Skill Points": "200",
+        "Eval. Points": "180",
+        "Point Ratio": "0.90"
+    },
+    {
+        "Skill-Info": "Inherited",
+        "Skill Name": "Flashy☆Landingひらめき☆ランディング",
+        "Description": "Very slightly increase ability to break out of the pack on the straight after engaging in a challenge toward the front on the final corner or later.",
+        "Skill Points": "200",
+        "Eval. Points": "180",
+        "Point Ratio": "0.90"
+    },
+    {
+        "Skill-Info": "Inherited",
+        "Skill Name": "G00 1st. F∞;G00 1st.F∞;",
+        "Description": "Slightly increase velocity when positioned toward the front after making it to the final straight without faltering.",
+        "Skill Points": "200",
+        "Eval. Points": "180",
+        "Point Ratio": "0.90"
+    },
+    {
+        "Skill-Info": "Inherited",
+        "Skill Name": "Let's Pump Some Iron!レッツ・アナボリック！",
+        "Description": "Slightly increase acceleration in an attempt to move up on a corner late-race.",
+        "Skill Points": "200",
+        "Eval. Points": "180",
+        "Point Ratio": "0.90"
+    },
+    {
+        "Skill-Info": "Inherited",
+        "Skill Name": "YUMMY☆SPEED!I'M☆FULL☆SPEED!!",
+        "Description": "Very slightly kick forward when moderately tired while well-positioned halfway through the race.",
+        "Skill Points": "200",
+        "Eval. Points": "180",
+        "Point Ratio": "0.90"
+    },
+    {
+        "Skill-Info": "Inherited",
+        "Skill Name": "Blue Rose Closerブルーローズチェイサー",
+        "Description": "Slightly increase velocity on the final straight after passing another runner in the front part of the pack on the final corner or later.",
+        "Skill Points": "200",
+        "Eval. Points": "180",
+        "Point Ratio": "0.90"
+    },
+    {
+        "Skill-Info": "Inherited",
+        "Skill Name": "U=ma2U=ma2",
+        "Description": "Slightly recover endurance and very slightly increase velocity for a moderate duration when sitting off the pace on a corner in the second half of the race.",
+        "Skill Points": "200",
+        "Eval. Points": "180",
+        "Point Ratio": "0.90"
+    },
+    {
+        "Skill-Info": "Inherited",
+        "Skill Name": "Our Ticket to Win!勝利のチケットを、君にッ！",
+        "Description": "Slightly increase velocity when positioned toward the front on the final straight after engaging in a challenge on the final corner or later.",
+        "Skill Points": "200",
+        "Eval. Points": "180",
+        "Point Ratio": "0.90"
+    },
+    {
+        "Skill-Info": "Inherited",
+        "Skill Name": "Schwarzes SchwertSchwarzes Schwert",
+        "Description": "Slightly increase velocity in a dash for the lead after running calmly and according to plan up until the final straight.",
+        "Skill Points": "200",
+        "Eval. Points": "180",
+        "Point Ratio": "0.90"
+    },
+    {
+        "Skill-Info": "Inherited",
+        "Skill Name": "#LookatCurren#LookatCurren",
+        "Description": "Very slightly begin to advance when passing another runner while well-positioned around halfway through the race.",
+        "Skill Points": "200",
+        "Eval. Points": "180",
+        "Point Ratio": "0.90"
+    },
+    {
+        "Skill-Info": "Inherited",
+        "Skill Name": "KEEP IT REAL.KEEP IT REAL.",
+        "Description": "Very slightly increase acceleration steadily when starting to make a move from midpack in the second half of the race.",
+        "Skill Points": "200",
+        "Eval. Points": "180",
+        "Point Ratio": "0.90"
+    },
+    {
+        "Skill-Info": "Inherited",
+        "Skill Name": "Genius x Bakushin = Victory優等生×バクシン＝大勝利ッ",
+        "Description": "Slightly increase velocity when engaged in a challenge toward the front in the second half of the race.",
+        "Skill Points": "200",
+        "Eval. Points": "180",
+        "Point Ratio": "0.90"
+    },
+    {
+        "Skill-Info": "Inherited",
+        "Skill Name": "Pure Heartピュリティオブハート",
+        "Description": "Moderately recover endurance when well-positioned mid-race.",
+        "Skill Points": "200",
+        "Eval. Points": "180",
+        "Point Ratio": "0.90"
+    },
+    {
+        "Skill-Info": "Inherited",
+        "Skill Name": "SPARKLY☆STARDOMキラキラ☆STARDOM",
+        "Description": "Become very slightly empowered to keep the advantage when positioned toward the front and close to the runner behind on a straight mid-race.",
+        "Skill Points": "200",
+        "Eval. Points": "180",
+        "Point Ratio": "0.90"
+    },
+    {
+        "Skill-Info": "Inherited",
+        "Skill Name": "NemesisNemesis",
+        "Description": "Slightly increase velocity when moving up from midpack on the final corner or later.",
+        "Skill Points": "200",
+        "Eval. Points": "180",
+        "Point Ratio": "0.90"
+    },
+    {
+        "Skill-Info": "Inherited",
+        "Skill Name": "Super-Duper Climaxワクワククライマックス",
+        "Description": "Slightly recover endurance with a glance at nearby runners when positioned toward the back on the final corner.",
+        "Skill Points": "200",
+        "Eval. Points": "180",
+        "Point Ratio": "0.90"
+    },
+    {
+        "Skill-Info": "Inherited",
+        "Skill Name": "I See Victory in My Future!来ます来てます来させます！",
+        "Description": "Slightly clear a path forward depending on divination results when the way ahead is jammed late-race.",
+        "Skill Points": "200",
+        "Eval. Points": "180",
+        "Point Ratio": "0.90"
+    },
+    {
+        "Skill-Info": "Inherited",
+        "Skill Name": "I Never Goof Up!I Never Goof Up!",
+        "Description": "Very slightly aim for the front when passing another runner from midpack or further back on a corner late-race.",
+        "Skill Points": "200",
+        "Eval. Points": "180",
+        "Point Ratio": "0.90"
+    },
+    {
+        "Skill-Info": "Inherited",
+        "Skill Name": "Just a Little Farther!きっとその先へ…！",
+        "Description": "Slightly increase velocity when positioned 3rd and about to lose late-race.",
+        "Skill Points": "200",
+        "Eval. Points": "180",
+        "Point Ratio": "0.90"
+    },
+    {
+        "Skill-Info": "Inherited",
+        "Skill Name": "Prideful KingPride of KING",
+        "Description": "Moderately increase velocity in a true display of skill with 200m remaining after racing calmly.",
+        "Skill Points": "200",
+        "Eval. Points": "180",
+        "Point Ratio": "0.90"
+    },
+    {
+        "Skill-Info": "Inherited",
+        "Skill Name": "Dazzl'n ♪ Diverわやかわ♪マリンダイヴ",
+        "Description": "Slightly recover endurance after activating 2 skills mid-race.",
+        "Skill Points": "200",
+        "Eval. Points": "180",
+        "Point Ratio": "0.90"
+    },
+    {
+        "Skill-Info": "Inherited",
+        "Skill Name": "Certain Victory絶対は、ボクだ",
+        "Description": "Moderately increase velocity on the final straight after being on the heels of another runner toward the front on the final corner or later.",
+        "Skill Points": "200",
+        "Eval. Points": "180",
+        "Point Ratio": "0.90"
+    },
+    {
+        "Skill-Info": "Inherited",
+        "Skill Name": "A Kiss for Courageグッときて♪Chu",
+        "Description": "Slightly increase velocity when positioned toward the front in the second half of the race after recovering endurance with a skill.",
+        "Skill Points": "200",
+        "Eval. Points": "180",
+        "Point Ratio": "0.90"
+    },
+    {
+        "Skill-Info": "Inherited",
+        "Skill Name": "Superior Healゲインヒール・スペリアー",
+        "Description": "Moderately recover endurance when overtaken toward the back mid-race.",
+        "Skill Points": "200",
+        "Eval. Points": "180",
+        "Point Ratio": "0.90"
+    },
+    {
+        "Skill-Info": "Inherited",
+        "Skill Name": "Legacy of the Strong最強の名を懸けて",
+        "Description": "Slightly increase velocity continuously when pressured by another runner and running out of energy toward the front on the final corner or later.",
+        "Skill Points": "200",
+        "Eval. Points": "180",
+        "Point Ratio": "0.90"
+    },
+    {
+        "Skill-Info": "Inherited",
+        "Skill Name": "Condor's Furyコンドル猛撃波",
+        "Description": "Slightly increase acceleration when aiming for the front from midpack on the final corner.",
+        "Skill Points": "200",
+        "Eval. Points": "180",
+        "Point Ratio": "0.90"
+    },
+    {
+        "Skill-Info": "Inherited",
+        "Skill Name": "Eternal Moments薫風、永遠なる瞬間を",
+        "Description": "Slightly increase velocity when starting to make a move from a position toward the front mid-race.",
+        "Skill Points": "200",
+        "Eval. Points": "180",
+        "Point Ratio": "0.90"
+    },
+    {
+        "Skill-Info": "Inherited",
+        "Skill Name": "Flowery☆Maneuverフラワリー☆マニューバ",
+        "Description": "Slightly increase velocity when passing another runner toward the front on the final corner. If passing toward the back, slightly increase acceleration instead.",
+        "Skill Points": "200",
+        "Eval. Points": "180",
+        "Point Ratio": "0.90"
+    },
+    {
+        "Skill-Info": "Inherited",
+        "Skill Name": "Every Rose Has Its FangsDrain for rose",
+        "Description": "Slightly drain endurance from runners ahead when well-positioned and pressured by another runner mid-race.",
+        "Skill Points": "200",
+        "Eval. Points": "180",
+        "Point Ratio": "0.90"
+    },
+    {
+        "Skill-Info": "Inherited",
+        "Skill Name": "Give Mummy a Hug ♡ぐるぐるマミートリック♡",
+        "Description": "Very slightly increase ability to break out of the pack when well-positioned and close to the runner ahead on the final straight.",
+        "Skill Points": "200",
+        "Eval. Points": "180",
+        "Point Ratio": "0.90"
+    },
+    {
+        "Skill-Info": "Inherited",
+        "Skill Name": "Bountiful Harvest禾スナハチ登ル",
+        "Description": "Slightly increase velocity with a surge of fortune when pressured by another runner toward the back in the second half of the race.",
+        "Skill Points": "200",
+        "Eval. Points": "180",
+        "Point Ratio": "0.90"
+    }
+]
